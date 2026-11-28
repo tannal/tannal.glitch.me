@@ -1,5 +1,5 @@
 
-
+https://hackmd.io/@sysprog/rJpxe35szx
 
 Google 的 Android AppFunctions 正在往这个方向发展。
 
