@@ -1,5 +1,7 @@
 
 
+git commit -s --amend
+
 
 [Weekly report 7]
 
@@ -11,7 +13,7 @@ Fixing the imagecache listeners leak[1]
 
 **Add a new fuzzing job in the workflow in Servo which download a copy of tannal/servo-fuzzing and run the `servo_fuzzing.runner` with servoshell built by previous steps.** [2]
 
-Guard an unwrap for `LazyCallback` in Servo. [3]
+Fix a memory leaks when loading the same image many times in the same page[3]
 
 Report two issues found by fuzzing scripts on my Github Codespaces [4] [5].
 
@@ -21,7 +23,7 @@ Next:
 
 Looking into the next problems in the servo leaks repo.
 
-Investigate rego's report if I have more time. [6] [7]
+Investigate rego's another report if I have more time. [6] [7]
 
 Links:
 
@@ -29,7 +31,7 @@ Links:
 
 [2] https://github.com/servo/servo/compare/main...tannal:servo:fuzzing-try?expand=1
 
-[3] https://github.com/servo/servo/pull/50085
+[3] https://github.com/servo/servo/pull/50360
 
 [4] https://github.com/servo/servo/issues/49996
 
