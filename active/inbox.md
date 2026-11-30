@@ -1,5 +1,8 @@
 
 
+
+https://github.com/servo/servo/compare/main...tannal:servo:fix-servoshell-ime?expand=1
+
 git commit -s --amend
 
 
@@ -9,13 +12,13 @@ Worked hours: 25h:15min
 
 Tasks:
 
-Fixing the imagecache listeners leak[1]
+*Fixing the imagecache listeners leak reported by rego*[1]
 
-**Add a new fuzzing job in the workflow in Servo which download a copy of tannal/servo-fuzzing and run the `servo_fuzzing.runner` with servoshell built by previous steps.** [2]
+*Fixing AudioContext and oscillator leaks in servo, current implementation still ad hoc, we need a better design* [2]
 
-Fix a memory leaks when loading the same image many times in the same page[3]
+Fix a IME forwarding issue in servoshell [3]
 
-Report two issues found by fuzzing scripts on my Github Codespaces [4] [5].
+4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [4] [5].
 
 Next:
 
@@ -27,11 +30,11 @@ Investigate rego's another report if I have more time. [6] [7]
 
 Links:
 
-[1] https://github.com/tannal/servo/actions/runs/45347217737/job/138293627434
+[1] https://github.com/servo/servo/pull/50360
 
 [2] https://github.com/servo/servo/compare/main...tannal:servo:fuzzing-try?expand=1
 
-[3] https://github.com/servo/servo/pull/50360
+[3] 
 
 [4] https://github.com/servo/servo/issues/49996
 
