@@ -1,6 +1,44 @@
 
 
 
+[Weekly report 8]
+
+Worked hours: 25h:00min
+
+Tasks:
+
+Fixing the imagecache listeners leak reported by rego [1][2]
+
+Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [3]
+
+**A ContextLifecycleObserver is deisgned for a couple of objects like OfflineAudioContext, Bluetooth, Worklet, IndexDB, and Martin's repo etc** [4]
+
+4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [5].
+
+Next:
+
+**Whether runner/executor should be shared between discovery process and PR gating in servo, or Servo should has its own runner for replay the bundles.**
+
+Looking into the next problems in the servo leaks repo, now 4/(15+1).
+
+Investigate rego's another report if I have more time. [6]
+
+Links:
+
+[1] https://github.com/servo/servo/pull/50360
+
+[2] https://github.com/mrobinson/servo-leaks/issues/2
+
+[3] https://github.com/tannal/servo/compare/main...fix-audio-context-adhoc
+
+[4] https://github.com/tannal/servo/compare/main...fix-audio-context-document-teardown
+
+[5] https://github.com/tannal/servo-fuzzing/issues/
+
+[6] https://github.com/mrobinson/servo-leaks/issues/3
+
+
+
 https://github.com/servo/servo/compare/main...tannal:servo:fix-servoshell-ime?expand=1
 
 git commit -s --amend
@@ -9,41 +47,39 @@ Learned Index
 
 [Weekly report 7]
 
-Worked hours: 25h:15min
+Worked hours: 25h:00min
 
 Tasks:
 
-*Fixing the imagecache listeners leak reported by rego*[1]
+Fixing the imagecache listeners leak reported by rego [1][2]
 
-Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [2]
+Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [3]
 
-Fix a IME forwarding issue in servoshell [3]
+**A ContextLifecycleObserver is deisgned for a couple of objects like OfflineAudioContext, Bluetooth, Worklet, IndexDB, and Martin's repo etc** [4]
 
-4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [4] [5].
+4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [5].
 
 Next:
 
-**Discuss about whether runner/executor is shared between discovery process and PR gating in servo, or Servo should has its own runner for replay the bundles.**
+**Whether runner/executor should be shared between discovery process and PR gating in servo, or Servo should has its own runner for replay the bundles.**
 
-Looking into the next problems in the servo leaks repo.
+Looking into the next problems in the servo leaks repo, now 4/(15+1).
 
-Investigate rego's another report if I have more time. [6] [7]
+Investigate rego's another report if I have more time. [6]
 
 Links:
 
 [1] https://github.com/servo/servo/pull/50360
 
-[2] https://github.com/servo/servo/compare/main...tannal:servo:fuzzing-try?expand=1
+[2] https://github.com/mrobinson/servo-leaks/issues/2
 
-[3] 
+[3] https://github.com/tannal/servo/compare/main...fix-audio-context-adhoc
 
-[4] https://github.com/servo/servo/issues/49996
+[4] https://github.com/tannal/servo/compare/main...fix-audio-context-document-teardown
 
-[5] https://github.com/servo/servo/issues/49997
+[5] https://github.com/tannal/servo-fuzzing/issues/
 
-[6] https://github.com/mrobinson/servo-leaks/issues/2
-
-[7] https://github.com/mrobinson/servo-leaks/issues/3
+[6] https://github.com/mrobinson/servo-leaks/issues/3
 
 
 
