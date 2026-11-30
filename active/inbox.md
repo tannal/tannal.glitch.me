@@ -1,4 +1,4 @@
-
+git diff HEAD@{1} HEAD
 
 
 [Weekly report 8]
