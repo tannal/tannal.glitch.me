@@ -15,9 +15,7 @@ Tasks:
 
 *Fixing the imagecache listeners leak reported by rego*[1]
 
-Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed[2]
-
-I have a observer design which is suitable for all 
+Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [2]
 
 Fix a IME forwarding issue in servoshell [3]
 
