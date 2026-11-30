@@ -5,6 +5,7 @@ https://github.com/servo/servo/compare/main...tannal:servo:fix-servoshell-ime?ex
 
 git commit -s --amend
 
+Learned Index
 
 [Weekly report 7]
 
