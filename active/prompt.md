@@ -21,11 +21,6 @@ Error at https://chatgpt.com/unauth-mweb/assets/octane-signals-engine-CI9cH6LI.j
 Error at :0:1 uncaught exception: undefined
 [2026-11-21T09:34:09Z ERROR servoshell::desktop::headed_window] Error at :0:1 uncaught exception: undefined
 
-
-
-
-
-
 ChatGPT 网页版聊天输入框，是一个基于 contenteditable 的 ProseMirror 编辑器。
 
 Grok 的网页聊天输入框使用了 Tiptap + ProseMirror，并且基于 contenteditable。
