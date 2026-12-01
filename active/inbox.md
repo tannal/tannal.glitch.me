@@ -1,3 +1,10 @@
+
+
+servo-fuzzing setup-generators
+
+
+Sovereign Tech Fund
+
 git diff HEAD@{1} HEAD
 
 
@@ -172,7 +179,7 @@ gh workflow run import-crashes.yml \
   -f jobs=2
 
 while true; do
-  ./fuzz-continuous.sh --count 400 -j 4 --timeout 2.0 --iterations 5
+  ./fuzz-continuous.sh --count 400 -j 4 --timeout 8.0 --iterations 5
 done
 
 tar -czf target/new-panic-corpus.tar.gz -C target/panic-corpus .
