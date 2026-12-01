@@ -1,5 +1,40 @@
 
 
+
+公开流量池 + 信任展示 + 获客入口
+
+所以很多人认为，先行者用风险换来的信息优势，短期内作为护城河是合理的。
+
+真正有争议的是：这个护城河应该维持多久？以及该不该通过付费、私域、合作的方式有选择地开放。
+
+技术背景 + 持续输出建立信任
+
+servo-fuzzing import target/panic-corpus \
+  --binary ./servo/servoshell \
+  --signatures signatures/rust-panic.json \
+  --corpus target/triaged-corpus \
+  --output target/triage \
+  --timeout 6.0 \
+  --attempts 3 \
+  --jobs 2 \
+  --max-tests 5000 \
+  --reduce-timeout 6.0 \
+  --reduce-max-seconds 120 \
+  --include-regressions \
+  --lookup-github \
+  --reduce
+
+servo-fuzzing propose \
+  --drafts target/triage/draft-signatures.json \
+  --corpus target/triaged-corpus \
+  --binary ./servo/servoshell \
+  --output target/proposals \
+  --repo tannal/servo-fuzzing \
+  --history signatures/fixed-history.json \
+  --timeout 6.0 \
+  --attempts 3 \
+  --bisect
+
 servo-fuzzing setup-generators
 
 
