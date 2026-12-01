@@ -1,4 +1,11 @@
 
+
+./fuzz-continuous.sh --count 400 -j 8 --timeout 8.0 --iterations 0
+
+while true; do
+  ./fuzz-continuous.sh --count 400 -j 8 --timeout 8.0 --iterations 10
+done
+
 公开内容（信任+曝光）→ 私域（筛选+培育）→ 高客单成交（课程/服务/社群）→ 老客转介绍。
 
 公开流量池 + 信任展示 + 获客入口
