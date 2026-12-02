@@ -1,5 +1,7 @@
 
 
+export PATH=/opt/ffmpeg/bin:$PATH
+
 22CM 9CM
 
 左手单音根音 + 右手单音旋律
