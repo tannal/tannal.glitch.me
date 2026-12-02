@@ -1,5 +1,62 @@
 
 
+# How secret frontier AI methods eventually become known
+
+You're partly right. Since about 2023, OpenAI, Anthropic and Google publish much less. The GPT-4 technical report, for example, explicitly withheld its architecture, data and training methods. But secrets in this field tend to leak quickly, and history shows that today's secrets usually come out later.
+
+## How the secrets get out
+
+| Channel | Examples |
+| --- | --- |
+| **Open labs replicate and publish** | OpenAI hid how o1 worked (Sept 2024). About 4 months later, **DeepSeek-R1** published a full recipe (RL with verifiable rewards plus GRPO) that matched it. DeepSeek, Qwen, Kimi, GLM, MiniMax, Meta and AI2 write detailed technical reports. |
+| **People move between labs** | Anthropic was founded by people from OpenAI. Thinking Machines (Schulman, Murati) and Discovery Loop (Dean, Vinyals) followed later. California doesn't enforce non-compete agreements, so know-how travels with people. |
+| **Talks, podcasts, blogs** | Melvin Johnson's talk on Gemini 4 post-training (rubrics, hidden tests, dogfooding) gave away a lot of the method without code. |
+| **Selective papers** | Labs still publish pieces: process reward models, deliberative alignment, Constitutional AI, interpretability, Google research papers. |
+| **System cards, model cards, regulation** | Safety reports reveal training details. California's SB 53 (2025) and the EU AI Act add transparency requirements. |
+| **Lawsuits and leaks** | Court documents in cases like Musk v. OpenAI and NYT v. OpenAI exposed internal emails and data practices. |
+| **Reverse engineering** | Researchers probe models through their APIs. Carlini et al. (2024) extracted hidden layer sizes of production models from API outputs. Tokenizers, pricing and speed also reveal architecture hints. |
+| **Independent rediscovery** | Good ideas are often simple, so several groups find them at about the same time. |
+| **Patents** | Published about 18 months after filing. |
+
+## What history suggests about "after 10 years"
+
+| Secret | When it was revealed |
+| --- | --- |
+| Bletchley Park breaking Enigma (1940s) | About 30 years later (1970s) |
+| GCHQ invented public-key cryptography (Ellis and Cocks, 1970–73) | 1997, about 25 years later. RSA had been rediscovered independently in 1977. |
+| Google's internal infrastructure (GFS, MapReduce, Bigtable) | Published a few years after internal use; then open source (Hadoop) made it common knowledge |
+| OpenAI's o1 reasoning recipe | About 4 months later (DeepSeek-R1) |
+
+The pattern is that AI algorithms spread far faster than military secrets did: usually in 6–24 months, not decades. Within 10 years, core ideas are almost always public through papers, retrospectives, memoirs, oral histories and open-source code.
+
+## What stays secret longer
+The algorithms are rarely the real moat. Harder to copy:
+- **The data:** the exact data mix, filtering, synthetic data pipelines, and the internal evaluation sets.
+- **Infrastructure:** training at scale on tens of thousands of chips, fault tolerance, RL rollout systems.
+- **Hands-on know-how:** which of thousands of small tricks actually matter, and the hyperparameters.
+- **Feedback loops from products:** for example, 100k internal engineers dogfooding Gemini, or ChatGPT's user signals.
+- **Team and culture:** fast iteration and good research judgment.
+
+That's why openly published methods don't immediately produce equal models. You need compute, data, engineering and people too.
+
+## How to follow along now
+1. **Open technical reports:** DeepSeek, Qwen, Kimi, GLM, AI2 (OLMo, Tülu), and NVIDIA Nemotron. These are often the best public descriptions of frontier methods.
+2. **Analysts:** Nathan Lambert's *Interconnects*, *SemiAnalysis* (often well informed, sometimes opinionated), and Hugging Face blog posts.
+3. **Talks and podcasts:** AI Engineer conferences, Latent Space, Dwarkesh Patel, and NeurIPS/ICML invited talks.
+4. **Primary documents:** system cards, model cards, safety frameworks, and job postings, which hint at what labs are building.
+5. **Signals in hindsight:** when several open labs start doing the same thing at once, it's usually what the closed labs did a year earlier.
+
+**In short:** the details of frontier algorithms are temporarily secret, not permanently. Open replication, people changing labs and independent rediscovery mean the core ideas usually become public within 1–2 years. The engineering, data and organizational know-how is what stays hidden longest.
+
+| 架构类型 | Hugging Face 上的存在感 | 现状说明 |
+| --- | --- | --- |
+| Transformer / LLM | 极高 | 绝对主流 |
+| 扩散模型 | 很高 | 图像/视频生成主力 |
+| CNN / 传统视觉 | 中等 | 仍有大量经典模型 |
+| State Space / Mamba | 中等偏高 | 新兴竞争者 |
+| Boltzmann / RBM | 极低 | 基本只剩历史和研究兴趣 |
+| 现代 Energy-Based | 低到中等 | 有一些实验性工作 |
+
 | Trend | Core idea | Examples |
 | --- | --- | --- |
 | RLVR goes mainstream | Reward = an executable check (tests pass, answer matches). In 2026 it shows up in nearly every lab's training reports. | DeepSeek-R1, Qwen3, Magistral, Gemma 3, MiMo |
