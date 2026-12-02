@@ -1,3 +1,6 @@
+
+http://microsoft.ai/
+
 MineRL BASALT competition
 
 export PATH=/opt/ffmpeg/bin:$PATH
