@@ -1,5 +1,8 @@
 
 
+
+通常是触发了沙箱最大存活时间、空闲超时，或者跑 fuzzing 时 OOM 导致容器崩溃重启，平台给你分了一个全新的初始容器
+
 https://tannal.github.io/open-piano-studio/
 
 很多人直接说 Claude（尤其是 Opus 系列）在长文写作、文风、taste、自然度上明显优于当前 ChatGPT。写作者、内容创作者里，把 Claude 当主力、ChatGPT 当辅助的情况不少。这已经不是小众意见了。
