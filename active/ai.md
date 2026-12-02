@@ -1,5 +1,34 @@
 
 
+| Trend | Core idea | Examples |
+| --- | --- | --- |
+| RLVR goes mainstream | Reward = an executable check (tests pass, answer matches). In 2026 it shows up in nearly every lab's training reports. | DeepSeek-R1, Qwen3, Magistral, Gemma 3, MiMo |
+| GRPO becomes a family | Few labs run plain GRPO anymore. Each patches stability, length bias or sampling. Hugging Face's RL library (TRL) now uses the DAPO loss by default. | DAPO, Dr. GRPO, GSPO (Qwen), CISPO (MiniMax) |
+| Hybrid rewards | Rule-based checks + outcome reward models + generative judges. Judges are kept anchored to verifiable signals. | Kimi K2, GLM-5 |
+| Rubric-based RL | Replace one pass/fail bit with a detailed rubric: partial credit, edge cases, "would this patch get merged?" | Gemini 4 (below) |
+| The reward becomes an environment | Agentic RL: one sandbox per rollout. The model opens files, runs commands and uses tools, and is rewarded on the final outcome. | Cursor Composer, Kimi K3, Nemotron 3 Ultra, MiniMax Forge |
+| RL → distillation | Train domain expert models with RL, then merge them into one student via multi-teacher on-policy distillation. | DeepSeek-V4, MiMo-V2-Flash |
+| Anti-reward-hacking and honesty | Treat graders as an attack surface. Penalize "fabrication", i.e. claiming tests ran when they didn't. | Gemini 4, Anthropic, OpenAI |
+| AI-assisted R&D ("recursive self-improvement") | Models help build the next models. | Google's Koray Kavukcuoglu credits this for Gemini 4's pace. Anthropic says Claude "leads" about 26% of its R&D work. |
+
+Christiano 2017 → InstructGPT → Constitutional AI → DPO → DeepSeekMath (GRPO) → DeepSeek-R1 → DAPO / GSPO.
+
+| Person(s) | Contribution |
+| --- | --- |
+| Richard Sutton & Andrew Barto | Foundations of RL; won the 2024 Turing Award, a nice link to your awards table |
+| Paul Christiano, Jan Leike, Dario Amodei et al. | Deep RL from Human Preferences (2017), the founding RLHF paper |
+| John Schulman | TRPO and PPO; led ChatGPT post-training. Later at Anthropic, then Thinking Machines |
+| Daniel Ziegler, Nisan Stiennon et al. | First RLHF on language models (2019) and Learning to Summarize from Human Feedback (2020) |
+| Long Ouyang, Jeff Wu, Ryan Lowe et al. | InstructGPT (2022), the template for SFT → reward model → PPO |
+| Yuntao Bai, Jared Kaplan et al. (Anthropic) | HH-RLHF dataset and Constitutional AI / RLAIF (2022) |
+| Jason Wei, Quoc Le, Hyung Won Chung | FLAN instruction tuning and chain-of-thought prompting |
+| Eric Zelikman & Noah Goodman | STaR (2022): self-taught reasoning by bootstrapping on correct answers, a direct precursor of RLVR |
+| Karl Cobbe, Hunter Lightman et al. | GSM8K verifiers and process reward models |
+| Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Chelsea Finn, Chris Manning | DPO (2023) |
+| Noam Brown, Jakub Pachocki, Łukasz Kaiser and the o1 team | Reasoning via RL and test-time compute (o1, 2024) |
+| Zhihong Shao, Daya Guo et al. (DeepSeek) | GRPO (DeepSeekMath, 2024) and DeepSeek-R1 (2025, published in Nature), which made large-scale RLVR open and reproducible |
+| Nathan Lambert (AI2) | Tülu 3, coined the term "RLVR", author of the open RLHF Book |
+
 所以现在更强调 Agent UI（执行步骤、工具调用卡片、待确认操作、产物预览、历史可回溯），而不是单纯的对话气泡。
 
 对很多企业场景，MCP 工具 + Skills + 良好 prompt/路由 已经足够，不需要立刻微调。
