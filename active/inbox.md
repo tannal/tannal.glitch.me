@@ -1,5 +1,11 @@
 
+左手单音根音 + 右手单音旋律
 
+左手升级为 1 - 5 - 1 万能骨架
+
+左手变成“自动挡”后，反过来补右手和弦
+
+加密左手织体（半拍流动）
 
 通常是触发了沙箱最大存活时间、空闲超时，或者跑 fuzzing 时 OOM 导致容器崩溃重启，平台给你分了一个全新的初始容器
 
@@ -53,7 +59,7 @@ servo-fuzzing propose \
   --attempts 3 \
   --bisect
 
-servo-fuzzing setup-generators
+./servo-fuzzing setup-generators
 
 
 Sovereign Tech Fund
