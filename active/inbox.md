@@ -1,5 +1,9 @@
 
 
+https://job-search.astrazeneca.cn/%E5%B7%A5%E4%BD%9C/%E5%8C%97%E4%BA%AC/graduate-ai-scientist/12977/103673833584?utm_source=chatgpt.com
+
+https://www.miracleplus.com/join
+
 https://usethirdchair.com/?utm_source=chatgpt.com
 
 https://wasmer.io/values-and-culture
