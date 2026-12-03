@@ -1,6 +1,9 @@
 
 
 
+Markdown is the database. Git is the version control. The filesystem is the storage engine.
+
+
 
 12-03 6:30 AM Tues
 
