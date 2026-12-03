@@ -1,5 +1,16 @@
 
 
+- 身高：165cm
+- 体重：50kg
+- 肩宽：43cm
+- 净胸围：78cm
+- 腰围：70-76cm（预估，建议实际量一下）
+- 手臂到手腕：41-42cm
+- 内缝长：70cm
+- 体型：骨架小偏瘦
+
+手长13CM，手宽7CM，掌围22.5cm，跨度17CM
+
 https://job-search.astrazeneca.cn/%E5%B7%A5%E4%BD%9C/%E5%8C%97%E4%BA%AC/graduate-ai-scientist/12977/103673833584?utm_source=chatgpt.com
 
 https://www.miracleplus.com/join
