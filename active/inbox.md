@@ -1,5 +1,7 @@
 
 
+https://nlnet.nl/project/current.html
+
 Putting a PostScript-like servo:scene WIT API at the Wasm Component boundary gives Servo the exact same superpower: .wasm apps speak timeless 2D scene math, while Servo is free to evolve its renderer from vello_cpu → WebRender → wgpu/Vello → whatever GPU architecture exists in 2040 without breaking a single app.
 
 JS for Websites. Wasm for Apps.
