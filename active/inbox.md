@@ -1,3 +1,13 @@
+
+
+NLnet	开放互联网基础设施、Wasm ABI、互操作性
+Sovereign Tech Agency	关键开源基础设施、维护和安全
+Prototype Fund	公共利益软件原型
+NGI	开放互联网技术研究，需寻找后续开放项目
+W3C	标准化、浏览器接口、互操作性协作
+
+https://web-standards.dev/news/2026/11/state-of-javascript-2026/
+
 JIT/编译器在每条对象指针写入指令 obj.field = val 后自动插入几条检查指令，记录老年代指向新生代的跨代引用。
 
 将正则表达式字符串编译成有限状态自动机（DFA/NFA）跳转表，甚至直接生成专属的原生 .text 匹配指令。
