@@ -1,5 +1,540 @@
 
 
+工资低、加班多、劳动保护不足、职业发展不清晰、工作环境恶劣，都会使年轻人理性地拒绝某些岗位。
+
+即使一个岗位存在技能短缺，如果企业不愿意提高工资和改善条件，短缺也不一定转化为劳动者的议价能力。
+
+
+摄影师经常拒绝预算太低的小单。
+搬家公司不接一件家具的短途搬运。
+教师不愿意接 30 分钟的临时辅导。
+专业人士没有渠道承接小型咨询。
+当地维修师傅不愿意跨区接单。
+
+
+我认为你现在问到了一个比「大学生喜欢什么」更深的问题：
+
+**人的基本需求可能相当稳定，但一个需求什么时候变得足够重要，以至于一个人愿意采取行动、花时间、花钱，往往取决于偶然发生的事件。**
+
+这两个问题必须分开研究。
+
+例如：
+
+- 人一直需要住房，但不代表每个人现在都想租房。
+- 人一直需要社交，但不代表现在愿意认识陌生人。
+- 人一直需要赚钱，但不代表现在愿意找工作。
+- 人一直需要娱乐，但不代表现在愿意购买演唱会门票。
+- 人一直需要学习，但不代表现在愿意购买课程。
+
+真正有商业价值的不是发现「人喜欢什么」，而是：
+
+> 发现什么事件改变了一个人的优先级、约束、资源和行动意愿。
+
+这也是为什么我不建议把几千种消费需求全部做成一个静态分类目录。应该研究 **Demand Triggers（需求触发事件）**。
+
+## **1. 先建立一个理论框架：Need → Trigger → Job → Solution → Transaction**
+
+**1. Need — 长期存在的基本需求**
+
+社交、归属、学习、娱乐、健康、收入、安全、便利、身份认同。
+
+某件事情改变了当前状态
+
+**2. Trigger — 需求触发事件**
+
+毕业、搬家、失恋、考试、朋友邀请、设备损坏、工作变化、旅行计划。
+
+用户开始希望完成某件具体事情
+
+**3. Job — 需要完成的任务**
+
+找室友、准备面试、寻找旅行搭子、修理电脑、认识新朋友。
+
+用户探索可行的解决方式
+
+**4. Solution — 解决方案**
+
+找人、购买商品、预约服务、加入群组、参加活动、DIY。
+
+价值交换
+
+**5. Transaction — 真实交易**
+
+付费、交换、订阅、长期合作、复购。
+
+这个框架和 Jobs-to-Be-Done 非常接近。
+
+Clayton Christensen 等人的 JTBD 思路强调：理解用户在具体情境中希望取得什么进展，而不是只研究人口统计特征。HBR 的经典文章也特别强调，情境往往比客户画像更重要。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nngroup.com\&sz=32)
+
+NN/G+1
+
+
+
+Google 的 Messy Middle 研究则补充了一个重要环节：从 Trigger 到 Purchase，消费者会在探索和评估之间反复循环，而不是沿着一条直线前进。
+
+[image](https://www.google.com/s2/favicons?domain=https://business.google.com\&sz=32)
+
+Think with Google+1
+
+
+
+这就意味着：你的系统需要同时研究需求、事件、时间和解决方案。
+
+## **2. 我建议研究的 12 类需求触发事件**
+
+下面不是简单的消费分类，而是一个可以用于采集、访谈、社区观察和 Agent 分类的初始事件本体。
+
+[UASS San Lorenzo - Universidad Autónoma San Sebastián](https://images.openai.com/static-rsc-4/xg6gqPpmmyLtgJmYbCatMYrRtQYkrVcrbwjnGQ1heNhR2F73J9kSNJQ8HOWpE7LQSRYac015_YjrZcHDPSmRNXKAWOPPwjy19AivpDMYI5ElynFhzwpdPI5KuQCZ5M4k1-aS-4Cm9hqqa5xXHZQ5dEte-lUGeYchXxhBEOIXags?purpose=inline)
+
+**① 人生阶段变化（Life Transitions）**
+
+最高优先级
+
+- 入学、毕业、升学、就业、退休
+- 搬家、换城市、留学、回国
+- 恋爱、分手、结婚、生育
+- 养宠物、独立生活
+
+**潜在市场：** 教育、住房、招聘、搬运、婚恋、生活服务。
+
+[Laptop Doctor - Top Quality Repairs](https://images.openai.com/static-rsc-4/yL0jV1c6c9E-a2tKWdN2PDIjEuWR9wXngV9NBIt5Lhv2H74bklnvR0AWxItUO5FEeCjFSbExvjwcYMczol3EHdeaySLZg-4J8ACla5M7VuAYkYPS2Q2EIrN0EXqtbTEt_RIqvm-4R1aBpKO-8UMTR93LF3ARzRNiqovTaRyZhes?purpose=inline)
+
+**② 突发故障与意外（Breakdown / Disruption）**
+
+- 手机、电脑、汽车损坏
+- 租房纠纷、快递丢失
+- 临时取消行程
+- 宠物生病、设备故障
+
+**潜在市场：** 维修、替代品、应急服务、法律咨询、跑腿。
+
+[How Long to Study for Finals (Hours & Schedule) | Cramd Blog](https://images.openai.com/static-rsc-4/6YA0nAUCPaM1N18HYVLxMdGpeodN58QI4HrWUT1QNkXPTvv97g03eT880xeJpXSYpikATpaSF7mLmcnhs-kKhbdMVwJ6Ow_BIc0pCABj4do2FmWsCnmexfvFpqC8CI8wpAqQdebjjToexSS9mTC6ym7Bt9vKvOVOQBW0eGzlyuc?purpose=inline)
+
+**③ 时间截止与压力（Deadline / Urgency）**
+
+- 考试临近
+- 论文截止
+- 签证到期
+- 面试即将到来
+- 旅行日期确定
+
+**潜在市场：** 补习、代办、培训、专业辅导、快速交付服务。
+
+[Young woman having first working day getting acquainted with colleagues](https://images.openai.com/static-rsc-4/vRbXGcvd37NQhr1K6PzdNUOtlH1MvLuNb97ofmNH9mSVQZOBOYbnydSUHcZoAmEQBq6spqdFwJD8hUqoli-WoJJ2PYrg9Op7UhWFcPu0ZNQudon3FxHKjqNHQKZibyJU7nasLZ36syyh3QwvgZGf2PzBmhsNJBnjqXwdzHahiWcunVMWMxf0tKt9H_RtyxYX?purpose=inline)
+
+**④ 资源与约束变化（Resource Changes）**
+
+- 收入增加或减少
+- 获得奖学金、奖金
+- 时间变得紧张
+- 有了新的设备、车辆
+- 家庭经济条件变化
+
+**潜在市场：** 消费升级、二手交易、外包、共享、订阅。
+
+[海外で友達ゼロ。初めてミートアップに行ったら一瞬で友達ができた｜美咲｜🇹🇭🇻🇳🇮🇩](https://images.openai.com/static-rsc-4/pviy3cG61sUhX3-f0qSRsoIAxxzMr2tHLsS7fOaWrHdVqUoGp6ESghzkZK8CWPUZxy0__JkFSJbExJIHaXrS8U34HuxK3V_UtU2AveCZjn4X46GSa4ufHet7WcvaC_SVHQR0v0hi0lNyGmSM28AieZAolLAu_CXExIGxYWKR8to?purpose=inline)
+
+**⑤ 社交网络变化（Social Network Changes）**
+
+- 朋友邀请
+- 新同学、新同事
+- 原有朋友圈解散
+- 加入新社区
+- 认识某个有相同爱好的人
+
+**潜在市场：** 社交、活动、搭子、兴趣社群、陪伴服务。
+
+[Music Festival Joy Photo on Lummi](https://images.openai.com/static-rsc-4/JK7KgJ9f0z5Ysfd5t5MMcq2RwGJNzOS7ysK-n_rmHsuRNejzVcPqkhSNXxTLujktYcjYQiBoeRFmSKZcT_-Wr9z3aM3gmvXj1f7KGnBf3Ihu6CRQcOGNFEgOt1ULqinBsnHaQ_P5YFA86qXQDzE1S9ZyNbKXogUhsawCQay5uG8?purpose=inline)
+
+**⑥ 外部机会与稀缺性（Opportunity / Scarcity）**
+
+- 演唱会开票
+- 限时展览
+- 音乐节、比赛
+- 特殊旅行机会
+- 某个课程或活动开放报名
+
+**潜在市场：** 门票、拼团、交通、住宿、周边、活动组织。
+
+[ESI Training — Valdes Performance](https://images.openai.com/static-rsc-4/tb2RwDAG3VyulZnN7IpYh5BGGbRlWCm1vE6e1TnhCM9SdTM1rIGTRPTtYF_5fTqCObLz7c0RvF-nYkRHRfFIWpEnxCCpNsuzs4q-t3eRoXW74I-qoyrOmjMr4No09p_kv2b2cGiz_QnytD833EnZPtjOXvP4fXIY70oLq-0ZL2g?purpose=inline)
+
+**⑦ 身体与健康状态变化（Physical State）**
+
+- 开始健身
+- 体重变化
+- 运动受伤
+- 睡眠质量变差
+- 需要调整饮食
+
+**潜在市场：** 健身、运动搭子、营养、康复、健康服务。
+
+[Payd - Track Video Profits & Manage Brand Deals | YouTuber Finance Tool](https://images.openai.com/static-rsc-4/YjIlUqi1_zRymSv_Px6wUfKK4ZxayKSh2o6pkTZprAOjXwwIOxTkGfgK7dt58KA03JXcK9vOnxniwEkrFpoM7fmxuLs1TPy2CCxqPaGw21YbIPtj5k4thZo9oqKlv67f-lr4aQQNfazLVLGHl0K4XVO_MQrgssB-rysB0uqg3CQ?purpose=inline)
+
+**⑧ 新兴趣与身份认同（Identity / Aspiration）**
+
+- 开始学习乐器
+- 想做自媒体
+- 开始摄影
+- 进入二次元圈子
+- 想培养新的技能
+
+**潜在市场：** 教练、课程、设备、社群、创作协作。
+
+[La herramienta definitiva para planificar un viaje con tus amigos y no odiarles en el intento | Traveler](https://images.openai.com/static-rsc-4/Q5WtJgrhB5vcfOl9K-Qk0n3EwbZz81drR-OhjEHlKvkMhq8LtDhTsNxs7Jc6T8CCai87eo9fdFK5LTTxMtSUPhS7-_J8ZA_kjsdf0-kik1HSEVWEWKGlbSWImxX0gVOA9n4WGHaU0dWqB68RNfPKuFlbG-QOC9Ks9aN0DsEwVMI?purpose=inline)
+
+**⑨ 协调与组织需求（Coordination）**
+
+- 几个人决定一起旅行
+- 找球友组队
+- 组织生日派对
+- 寻找拼车、拼房
+- 合作完成项目
+
+**潜在市场：** C2C 撮合、活动组织、共享资源、预订。
+
+[Best Social Media Marketing Tools 2026](https://images.openai.com/static-rsc-4/YtZBTH4eqmZrMaSc4tiDS7fZfPGOSz8lW3UyXxKQnt37MKin3laIHxbvIQX6d1SFir-7HcubPdoXc1YzlOwjC2MRYAaswAvQzxZ-pMVAC6Egm5RifsguujBBATxzEtR2VjNwjuAbI8xUfZCYmDHe5OqvW4m-29gfMN6D0dKK8is?purpose=inline)
+
+**⑩ 现有解决方案失效（Solution Failure）**
+
+- 现有服务太贵
+- 找不到合适的人
+- 质量不满意
+- 平台体验太差
+- 以前的合作伙伴失联
+
+**潜在市场：** 替代服务、长尾供给、个性化撮合。
+
+[News– 2ndhandwarehouse.com](https://images.openai.com/static-rsc-4/F5VQ5pKYj0cFTawXAC2-ScnjRNF6beJcWvn5-OECVEiwXx20ys6MCqVwSnJebGrUGr4UyDXDIUkXQLz3CXxvwLv6TrgjoaRDxFYQbB2jU5Fa1IuYQ6tbccyaJ0gyIBFcyy4ND2DYehkoXItDG9nKURaqqns5ojf2YuOfQM9oDvE?purpose=inline)
+
+**⑪ 物品生命周期变化（Asset Lifecycle）**
+
+- 买入新设备
+- 旧物闲置
+- 需要出租房间
+- 搬家需要出售家具
+- 买车、卖车
+
+**潜在市场：** 二手 C2C、租赁、维修、回收、搬运。
+
+[Tokyo Rainy Pedestrian Crossing](https://images.openai.com/static-rsc-4/Vapr2rjPJpoBarXeDKiYE79WHV4dSUivn9ZyDXnSMw8ZEY1aD-RIUZp533ocxE2TJCnx395GX6x7n0ycoOJ6hv5lVgoMWM8W9GsmNyN-4KOQ_bMO8yDBW-Hs-4aXwBp9ODvy_1u8jmnYaXZmxhiNcDEG-j8dB4oe2hAPyoJ3AIZ4xSL39tnfSbit-H8II7wR?purpose=inline)
+
+**⑫ 环境与周期变化（Environmental / Seasonal）**
+
+- 天气突然变化
+- 寒暑假
+- 开学季
+- 节假日
+- 城市交通、政策、公共服务变化
+
+**潜在市场：** 季节商品、旅游、短租、临时服务、活动。
+
+这 12 类不是凭空分类。人生阶段与消费变化有 35 年文献的整合性综述支持；Amazon Ads 与 Alter Agents 对 18–74 岁消费者进行的研究，也直接研究了入学、毕业、搬家、结婚、生育等人生事件如何改变不同品类的需求。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com+2
+
+
+
+另外，服务转换研究中非常成熟的 Push-Pull-Mooring 模型，把用户从旧方案转向新方案的原因分成：
+
+- Push：原有方案让人不满意。
+- Pull：新方案更有吸引力。
+- Mooring：切换成本、习惯、关系等阻力。
+
+一项 2025 年基于 148 项实证研究的元分析，发现不满意程度和替代方案吸引力与切换意愿正相关，而切换成本会抑制切换。
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+doi.org
+
+
+
+我尤其看好第 ⑩ 类：用户已经有解决方案，但现有方案失效。因为这通常比单纯表达兴趣更接近实际购买行为。
+
+## **3. 不要只研究发生了什么，还要研究事件的组合**
+
+这里可能是你最有价值的发现来源。
+
+单一事件经常不足以产生交易，但两个或三个事件同时发生时，需求会突然变得非常具体。
+
+例如：
+
+| 事件组合          | 产生的需求        |
+| ------------- | ------------ |
+| 毕业 + 找工作      | 简历、面试、职业咨询   |
+| 毕业 + 搬家       | 二手家具、搬运、租房   |
+| 新城市 + 没有朋友    | 社交、活动、搭子     |
+| 考试临近 + 基础薄弱   | 一对一辅导        |
+| 失恋 + 社交圈缩小    | 陪伴、兴趣活动、认识新人 |
+| 买了新相机 + 准备旅行  | 摄影搭子、摄影指导    |
+| 开始健身 + 不会制定计划 | 私教、训练计划      |
+| 演唱会开票 + 没有同行者 | 找搭子、拼车、住宿    |
+
+注意，这些是待验证的假设，不是已经证明每个组合都有商业价值。
+
+我建议建立一个新的研究单位：
+
+**Demand Episode（需求片段）**
+
+它不是某个人的静态画像，而是某个人在某个时间、某个情境下产生的一次需求。
+
+一个人可能同时有五个 Demand Episodes。每个需求的生命周期、紧迫程度、支付意愿都不一样。
+
+这比给用户打一个「高价值用户」标签有意义得多。
+
+## **4. 研究重点应该从「用户喜欢什么」转向「什么让用户开始行动」**
+
+我建议把需求研究拆成六个问题：
+
+| 研究问题         | 具体要发现什么          |
+| ------------ | ---------------- |
+| Trigger      | 什么事件让需求出现？       |
+| Context      | 用户当时处于什么情境？      |
+| Friction     | 为什么原有方案不能解决？     |
+| Constraint   | 钱、时间、地点、能力有什么限制？ |
+| Substitution | 用户现在用什么替代方案？     |
+| Activation   | 什么条件使用户开始行动或付费？  |
+
+例如，不能只问：
+
+「你喜欢旅游吗？」
+
+而要问：
+
+- 上一次临时决定旅行是什么时候？
+- 是谁提出的？
+- 当时为什么决定去？
+- 有没有遇到同行者、交通、住宿问题？
+- 最后用了什么方案？
+- 哪一步最麻烦？
+- 有没有花钱解决？
+- 如果没有花钱，为什么？
+
+这里要特别注意：访谈回忆和真实行为并不总是一致。应该尽量寻找真实事件、真实交易、实际搜索和实际决策的证据。
+
+## **5. 哪些需求值得优先研究？我会按三个维度排序**
+
+不是所有需求都有 C2C 商业价值。
+
+比如刷短视频是高频需求，但用户未必需要向另一个人付费。找一个靠谱的摄影师、临时搬家帮手、旅行搭子，则更容易出现供需撮合机会。
+
+我建议用三个维度衡量：
+
+1. **触发频率**：事件多常发生？
+2. **需求紧迫性**：发生后多久必须解决？
+3. **供给碎片化**：现有平台是否很难找到合适的人？
+
+## **初始市场研究优先级**
+
+定性研究假设，并非实测市场规模或转化率
+
+**临时服务与突发需求**
+
+5/5
+
+维修、搬家、跑腿、临时帮忙
+
+**社交与活动撮合**
+
+5/5
+
+搭子、兴趣活动、运动、旅行
+
+**学习与技能服务**
+
+5/5
+
+辅导、语言交换、技能教学
+
+**人生阶段转换**
+
+4/5
+
+毕业、就业、租房、换城市
+
+**二手物品与资源共享**
+
+4/5
+
+闲置物品、设备、空间、租赁
+
+**兴趣消费与创作协作**
+
+3/5
+
+摄影、手工、音乐、内容创作
+
+我会优先做三种市场：
+
+- **时间敏感型 C2C**：用户现在就需要别人帮忙。
+- **关系驱动型 C2C**：用户需要找到特定的人，而非买标准商品。
+- **技能驱动型 C2C**：一个人拥有技能，另一个人有具体任务。
+
+这三种市场都具有长尾供需碎片化的特点。
+
+## **6. 你的 Agent 应该主动发现什么信号？**
+
+我建议建立一个 Demand Signal Observatory。
+
+不是单纯监控用户说了什么，而是识别需求从潜在到活跃的过程。
+
+| 信号    | 示例           | 价值      |
+| ----- | ------------ | ------- |
+| 表达问题  | 求推荐搬家公司      | 高       |
+| 寻找替代品 | 有没有比某平台更好的服务 | 高       |
+| 寻找同行者 | 有没有人周末去爬山    | 中高      |
+| 表达计划  | 下个月准备去日本     | 中       |
+| 表达约束  | 预算只有 500 元   | 高       |
+| 表达不满  | 找不到靠谱的摄影师    | 高       |
+| 发生事件  | 即将毕业         | 视具体需求而定 |
+| 公开互动  | 点赞某个活动       | 弱       |
+
+这里有一个重要的技术方向：
+
+**Intent Detection + Temporal Event Detection**
+
+Agent 需要从文本中提取：
+
+```
+Who: 谁？
+
+What: 想完成什么？
+
+When: 什么时候需要？
+
+Where: 在哪里？
+
+Why: 为什么现在需要？
+
+Constraints: 有哪些限制？
+
+Current solution: 现在怎么解决？
+
+Unmet need: 还有什么没有解决？
+```
+
+还要识别表达的时间性质：
+
+- Past：过去发生了。
+- Present：现在正在发生。
+- Planned：未来计划。
+- Conditional：如果某个条件成立才需要。
+- Hypothetical：只是设想，并不代表真实需求。
+
+例如：
+
+「我想学摄影」和「我下周要拍毕业照，想找个摄影师」完全不是同一种信号。
+
+## **7. 如何把研究转化为数据库和 Agent？**
+
+我建议在之前的 Supabase 项目中，把核心结构进一步调整成：
+
+**Demand Intelligence Data Model**
+
+**People**
+
+人物、公开身份、关系、联系许可
+
+**Events**
+
+人生事件、突发事件、计划、环境变化
+
+**Demand Episodes**
+
+需求发生、状态变化、时间窗口、约束
+
+**Jobs / Solutions**
+
+用户希望完成的任务、替代方案、潜在供给
+
+**Interactions / Transactions**
+
+交流、活动、报价、付款、复购
+
+技术上我会采用：
+
+- Supabase PostgreSQL：结构化事件和关系。
+- `pgvector`：相似需求、相似事件检索。
+- Supabase Queues：异步分析事件。
+- Edge Functions：数据接入和轻量处理。
+- 独立 Agent Worker：跨来源分析、复杂推理。
+- Markdown + Git：每个 Demand Episode 自动生成可读的研究记录。
+
+Supabase 官方的 Queues 支持持久化消息和后台消费，可以承担事件分析任务的调度。[Supabase Queues 文档](https://supabase.com/docs/guides/queues?utm_source=chatgpt.com)。
+
+### **我甚至建议增加一个特殊的数据对象：Market Opportunity**
+
+它不属于某个人，而是从很多人的需求片段中归纳出来的市场机会。
+
+上面的数字仅为示例，不是实际调查结果。
+
+这样 Agent 不只服务单个用户，还能持续发现新的长尾市场。
+
+## **8. 我建议实际做一个 30 天的需求研究实验**
+
+不要一开始就试图覆盖所有人、所有需求。
+
+可以先研究大学生，但不只研究女大学生，也不把大学生作为最终市场边界。
+
+## **30-day Demand Discovery**
+
+1. **第 1 周：需求地图**
+
+   收集 200–300 条公开需求表达，来自小红书、抖音、B站、贴吧、豆瓣、校园社区等允许访问的来源。
+
+   目标：建立 12 类触发事件的初始分类。
+2. **第 2 周：真实用户访谈**
+
+   访谈 15–20 人，重点回溯最近一次真实需求、解决过程和实际支出。
+
+   目标：找到重复出现的需求片段。
+3. **第 3 周：人工撮合实验**
+
+   选择 2–3 个需求类别，尝试找到真实供给者，进行小规模撮合。
+
+   目标：观察双方是否愿意沟通、是否愿意完成交易。
+4. **第 4 周：付费验证**
+
+   提供真实、可交付的小型服务，观察用户是否愿意支付真实价格。
+
+   目标：验证需求，而不是验证口头兴趣。
+
+最重要的不是收集多少条帖子，而是能够回答：
+
+- 哪些触发事件反复产生需求？
+- 哪些需求现在没有合适的解决方案？
+- 哪些人愿意为解决问题付钱？
+- 哪些需求需要在未来某个时间重新出现？
+- 哪些需求可以通过人与人之间的撮合解决？
+
+## **9. 我认为还有一个更值得研究的方向**
+
+**Unmet Demand vs. Latent Demand**
+
+这两个市场经常被混淆。
+
+- Unmet Demand：用户现在有需求，但市场没有提供合适的解决方案。
+- Latent Demand：用户还没有主动寻找解决方案，甚至尚未意识到自己需要它。
+
+例如：
+
+| 场景              | 类型             |
+| --------------- | -------------- |
+| 想找摄影师，但找不到合适的人  | Unmet          |
+| 想旅行，但没有合适的同行者   | Unmet / Latent |
+| 从来没想过付钱找人教钢琴    | Latent         |
+| 想搬家但还没决定搬       | Latent         |
+| 正在找工作但不满意现有招聘平台 | Unmet          |
+
+前者可以通过主动搜索和撮合来解决。
+
+后者则需要观察环境变化、生活事件和用户行为，找到需求出现的时机。
+
+但不能通过窥探私人生活、推断敏感属性来预测个人的脆弱时刻。应该优先使用用户主动表达、公开需求和明确授权的数据。
+
 # How secret frontier AI methods eventually become known
 
 You're partly right. Since about 2023, OpenAI, Anthropic and Google publish much less. The GPT-4 technical report, for example, explicitly withheld its architecture, data and training methods. But secrets in this field tend to leak quickly, and history shows that today's secrets usually come out later.
