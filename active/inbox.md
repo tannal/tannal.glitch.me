@@ -1,4 +1,22 @@
 
+
+https://wayofmarkdown.com/markdown-database
+
+https://github.com/carloslfu/db.md?utm_source=chatgpt.com
+
+https://www.azaliamirhoseini.com/
+https://www.ricursive.com/careers
+
+https://www.youtube.com/watch?v=6YnLB0XbTnI
+
+Azalia Mirhoseini
+
+https://www.youtube.com/watch?v=6YnLB0XbTnI
+
+91230800MA1B8HM33Q
+85407451@qq.com
+佳木斯市向阳区新谊社区长安路606号新世纪电脑城609号
+
 https://dealroom.co/companies/flexport
 
 佳木斯金未来教育软件开发有限公司

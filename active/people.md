@@ -1,3 +1,9 @@
+
+# 2026-12-04
+
+https://www.azaliamirhoseini.com/
+https://www.ricursive.com/careers
+
 # inbox
 
 Jim Keller
