@@ -1,6 +1,10 @@
 
 # 2026-12-04
 
+https://irislab.stanford.edu/?utm_source=chatgpt.com
+
+Chris Ré
+
 https://www.azaliamirhoseini.com/
 https://www.ricursive.com/careers
 
