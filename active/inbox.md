@@ -1,4 +1,7 @@
 
+VScode有没有紧迫感，人类可能不需要他了？人类不需要text editing以及电脑上的各种editing工作了，都会被AI代替，所有app退化成一个chatbox，和一系列review 改动loop工具
+
+https://fal.ai/
 
 Lightricks
 

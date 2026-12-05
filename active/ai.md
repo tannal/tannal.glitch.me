@@ -1,5 +1,7 @@
 
 
+Anthropic 在 2026 年 10 月推出了 Claude Motion Beta。它可以根据文字、图表、图片生成动画，并导出 MP4。
+
 有，而且已经形成了一个相当成熟的市场。这个领域通常叫 **Inference Cloud / Model-as-a-Service (MaaS)**。
 
 它们的产品形态基本是：
