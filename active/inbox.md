@@ -1,4 +1,18 @@
 
+
+
+
+
+
+https://www.irentmac.com/pricing
+
+极端一点看，确实有人设想未来大多数知识工作界面会退化成“一个强大的 chatbox + 一系列 review / 确认 / 回滚工具”。
+
+WebMCP
+A2UI
+
+https://arxiv.org/pdf/2610.40191
+
 VScode有没有紧迫感，人类可能不需要他了？人类不需要text editing以及电脑上的各种editing工作了，都会被AI代替，所有app退化成一个chatbox，和一系列review 改动loop工具
 
 https://fal.ai/

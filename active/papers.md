@@ -1,3 +1,7 @@
+
+
+https://arxiv.org/pdf/2610.40191
+
 # Research Problems Data Race Detection
 ## Classes 
 
@@ -65,4 +69,3 @@ https://www.usenix.org/system/files/fast21-dong.pdf
 Konstantinos Kallas https://angelhof.github.io/#mentoring
 
 > The goal of my research is to enable the development of high-performance applications with robust correctness guarantees. To achieve this goal, I build practical programmable software systems that target realistic workloads in widely-used environments. I build my systems on solid foundations using formal specifications and techniques drawn from the programming languages, compilers, and formal methods literature.
-
