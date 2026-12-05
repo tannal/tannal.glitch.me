@@ -1,4 +1,12 @@
 
+Azalia Mirhoseini 目前大约 39–40 岁。
+
+Women choose people-oriented fields, men choose thing-oriented fields
+
+教育、护理与健康科学
+社会科学、心理学、人文
+法学、商科、设计、传媒等
+
 https://docs.e2b.dev/billing#when-am-i-charged
 
 http://fonzi.ai/motion/stainless-com
