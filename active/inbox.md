@@ -1,5 +1,20 @@
 
+
+全球 AI、软件、研究机构	英语
+欧洲软件公司、国际创业公司	英语 + 德语 / 法语
+欧洲工业、自动化、机械、汽车	德语
+法国及非洲市场	法语
+拉美科技创业和美国西语市场	西班牙语
+巴西科技、金融、工业	葡萄牙语
+意大利工业设计、机械和奢侈品	意大利语
+
+英语法语德语意大利语西语
+
+Gender-Equality Paradox
+
 Azalia Mirhoseini 目前大约 39–40 岁。
+
+Tian Gao 25-26
 
 Women choose people-oriented fields, men choose thing-oriented fields
 
