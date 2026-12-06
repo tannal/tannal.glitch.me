@@ -1,7 +1,8 @@
 
 
+https://openuncensored.com/models/deepseek-v4.1-flash-1017-uncensored
 
-
+直接去掉拒绝行为（abliteration 等技术在 2026 年已经非常成熟，社区有大量“uncensored / abliterated”版本）
 
 滑向那种怎么说都对、但没法被证伪的漂亮空话。
 
