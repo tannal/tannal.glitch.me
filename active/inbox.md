@@ -1,5 +1,7 @@
 
 
+git stash show stash@{0}
+
 https://openuncensored.com/models/deepseek-v4.1-flash-1017-uncensored
 
 直接去掉拒绝行为（abliteration 等技术在 2026 年已经非常成熟，社区有大量“uncensored / abliterated”版本）
