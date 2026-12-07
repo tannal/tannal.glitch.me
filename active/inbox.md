@@ -1,5 +1,9 @@
 
 
+https://jobs.opennash.com/explore/
+
+腾讯招聘官网近期有「小微推荐算法工程师」等岗位，明确提到搭建 Personal Agent 系统、用户画像、主动推荐、Agentic 服务等方向。说明小微正在从“被动响应”往“主动感知需求、主动服务”推进，相关算法、Agent、推荐方向都有扩招。可以直接去腾讯招聘官网搜“小微”或“Personal Agent”相关岗位。
+
 http://stitch.google.com/projects/15844508639672249355?utm_source=chatgpt.com
 
 git stash show stash@{0}
