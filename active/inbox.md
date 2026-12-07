@@ -1,4 +1,9 @@
 
+半导体行业，工业链外贸出口行业，跨境电商，基础教育k12 sat和成人教育，学外语语言人文艺术行业，物流行业运客运商品
+
+晶圆厂的上游是chip designer吧？上游估计有很多岗位？
+
+
 https://semidynamics.com/
 
 https://github.com/LadybirdBrowser/ladybird/issues/17304
