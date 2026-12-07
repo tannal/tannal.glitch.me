@@ -1,4 +1,8 @@
 
+https://semidynamics.com/
+
+https://github.com/LadybirdBrowser/ladybird/issues/17304
+
 https://a9ihi0un9c.jobs.feishu.cn/fte/position/list?keywords=&category=&location=&project=&type=&job_hot_flag=&current=1&limit=10&functionCategory=7477890614848751883&tag=
 
 https://www.genspark.ai/business/careers#roles
