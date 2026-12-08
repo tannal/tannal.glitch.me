@@ -1,4 +1,9 @@
 
+
+https://zujuan.21cnjy.com/paper/paper-exam-list?xd=3&chid=3
+
+https://zujuan.21cnjy.com/paper/paper-exam-list?chid=3&page=1&papertype=7&province_id=19&xd=2&utm_source=chatgpt.com
+
 过去很多需求因为“找人贵、沟通累、怕踩坑”而被压抑了；当外包和协作变轻之后，需求端会迅速扩容。
 
 需求端会扩容，但集中在三类：有明确预算的中小企业、需要快速试错的大公司业务线、以及愿意为"省心和兜底"付溢价的买家。扩容速度取决于验收和兜底机制，而不是需求本身。反过来，纯"便宜"的低端需求，大概率会被 AI 直接吃掉，而不是流向超级个体。
