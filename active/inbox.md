@@ -1,5 +1,11 @@
 
 
+sudo systemctl enable --now rustdesk
+
+初中孩子的学习单可以写「先把这一步练到独立会做，再用一道深圳中考风格的题验收」；高中孩子的学习单要多写两列：「这一步在真题里怎么考」和「考场上怎样把会的步骤变成分」。如果高中孩子的基础也断在初中，完全可以退回初中的例子讲。补好以后，拿高中题验证他能不能用回去。
+
+https://www.xuedaozhenti.com/questions
+
 https://zujuan.21cnjy.com/paper/paper-exam-list?xd=3&chid=3
 
 https://zujuan.21cnjy.com/paper/paper-exam-list?chid=3&page=1&papertype=7&province_id=19&xd=2&utm_source=chatgpt.com
