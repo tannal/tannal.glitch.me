@@ -1,5 +1,13 @@
 
 
+# 2026-12-09
+
+Observability
+
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+# 2026-12-08
+
 一个带着无限位随机小数的“经典实数”，物理宇宙根本装不下，它大概率从来就没在现实中存在过
 
 http://jobs.opennash.com/explore/
