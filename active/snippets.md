@@ -1,4 +1,26 @@
 
+```
+clearInterval(window._ctrlEnterTimer);
+
+window._ctrlEnterTimer = setInterval(() => {
+  const el = document.activeElement;
+  if (!el) return;
+
+  const opts = {
+    key: 'Enter',
+    code: 'Enter',
+    keyCode: 13,
+    which: 13,
+    ctrlKey: true,
+    bubbles: true,
+    cancelable: true,
+  };
+
+  el.dispatchEvent(new KeyboardEvent('keydown', opts));
+  el.dispatchEvent(new KeyboardEvent('keyup', opts));
+  console.log(`[${new Date().toLocaleTimeString()}] Sent Ctrl+Enter to:`, el);
+}, 10 * 60 * 1000);
+```
 
 
 ```json
