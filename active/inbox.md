@@ -1,6 +1,9 @@
 
 
+
 # 2026-12-09
+
+https://www.boson.ai/workspace/avatar
 
 很简单，deepseek harness有了，是开源的，在deepseek harness的基础上做一个antigravity.google.com出来
 
