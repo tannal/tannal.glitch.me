@@ -1,4 +1,7 @@
 
+
+先打美国验证产品和付费，再延伸到欧洲和澳加
+
 男：法定 63，弹性区间大约 60–66
 女（原 55 档）：法定 58，弹性大约 55–61
 女（原 50 档）：法定 55，弹性大约 50–58
@@ -15,11 +18,9 @@ Worked hours: 35h:00min
 
 Tasks:
 
-Fuzzing ladybird with my servo-fuzzing setup and found two panic [1]
+Fuzzing ladybird with my servo-fuzzing setup and found two panic [1] [2]
 
-I think servo-fuzzing can also serve ladybird or any new web engines in the future.
-
-Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [3]
+Servo-fuzzing can also serve ladybird or any new web engines in the future.
 
 4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [5].
 
