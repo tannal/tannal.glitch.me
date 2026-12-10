@@ -1,6 +1,10 @@
 
 # 2026-12-10
 
+https://github.com/qingshuo/China-Gaokao-Papers-Collection/blob/main/papers/2026/GD/%E7%89%A9%E7%90%86/2026%E5%B9%BF%E4%B8%9C.pdf
+
+chrome://inspect/#remote-debugging
+
 https://yue.noizai.net/
 
 能“做出来”不再加分，能“验出来”和“兜得住”才给晋升。
