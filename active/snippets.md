@@ -1,4 +1,60 @@
 
+
+```
+$chromeExe = @(
+    (Get-Process chrome -ErrorAction SilentlyContinue | Where-Object Path | Select-Object -First 1).Path
+    (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe', 'HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe' -ErrorAction SilentlyContinue | Select-Object -First 1).'(default)'
+    (Get-Command chrome -ErrorAction SilentlyContinue).Source
+    (Get-Item "$env:USERPROFILE\scoop\apps\googlechrome*\current\chrome.exe" -ErrorAction SilentlyContinue | Select-Object -First 1).FullName
+) | Where-Object { $_ -and (Test-Path $_) } | Select-Object -First 1
+
+if (-not $chromeExe) { throw "未自动找到 chrome.exe，请先打开一次 Chrome 再重跑，或在 chrome://version 里复制可执行文件路径。" }
+
+Write-Host "Chrome: $chromeExe" -ForegroundColor Green
+
+Start-Process $chromeExe -ArgumentList `
+    "--remote-debugging-port=9223", `
+    "--user-data-dir=$env:USERPROFILE\.codex-deepseek\chrome-profile", `
+    "https://discord.com/app"
+```
+
+
+```
+& {
+    $ErrorActionPreference = 'Stop'
+
+    npm i -g chrome-devtools-mcp@latest
+
+    $nodeExe = "$env:USERPROFILE\scoop\apps\nodejs-lts\current\node.exe"
+    $pkgDir = Join-Path (npm root -g).Trim() "chrome-devtools-mcp"
+    $pkgJson = Get-Content (Join-Path $pkgDir "package.json") -Raw | ConvertFrom-Json
+    $binRel = if ($pkgJson.bin -is [string]) {
+        $pkgJson.bin
+    } elseif ($pkgJson.bin.'chrome-devtools-mcp') {
+        $pkgJson.bin.'chrome-devtools-mcp'
+    } else {
+        ($pkgJson.bin.PSObject.Properties | Select-Object -First 1).Value
+    }
+    $entryJs = (Resolve-Path (Join-Path $pkgDir $binRel)).Path
+
+    Write-Host "nodeExe: $nodeExe" -ForegroundColor Green
+    Write-Host "entryJs: $entryJs" -ForegroundColor Green
+
+    codex-ds mcp remove chrome-devtools
+    codex-ds mcp add chrome-devtools --env SystemRoot=C:\Windows '--' $nodeExe $entryJs --browser-url=http://127.0.0.1:9222 --no-usage-statistics
+    codex-ds mcp list
+}
+```
+
+```
+# 挂载官方 Chrome DevTools MCP（接管已开启 9222 的 Chrome）
+codex-ds mcp add chrome-devtools -- cmd /c npx -y chrome-devtools-mcp@latest --browser-url=http://127.0.0.1:9222 --no-usage-statistics
+
+# 安装官方配套 Skills
+codex-ds plugin marketplace add ChromeDevTools/chrome-devtools-mcp
+codex-ds plugin add chrome-devtools-mcp@chrome-devtools-plugins
+```
+
 ```powershell
 function codex-ds {
     $oldHome = $env:CODEX_HOME
