@@ -1,4 +1,7 @@
 
+# 2026-12-10
+
+../servo/target/release/servoshell --pref mathml_core_enabled=true https://fred-wang.github.io/MathFonts/mozilla_mathml_test/?fontFamily=FiraMath
 
 # 2026-12-09
 
