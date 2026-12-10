@@ -1,25 +1,18 @@
 
-```
-clearInterval(window._ctrlEnterTimer);
-
-window._ctrlEnterTimer = setInterval(() => {
-  const el = document.activeElement;
-  if (!el) return;
-
-  const opts = {
-    key: 'Enter',
-    code: 'Enter',
-    keyCode: 13,
-    which: 13,
-    ctrlKey: true,
-    bubbles: true,
-    cancelable: true,
-  };
-
-  el.dispatchEvent(new KeyboardEvent('keydown', opts));
-  el.dispatchEvent(new KeyboardEvent('keyup', opts));
-  console.log(`[${new Date().toLocaleTimeString()}] Sent Ctrl+Enter to:`, el);
-}, 10 * 60 * 1000);
+```powershell
+function codex-ds {
+    $oldHome = $env:CODEX_HOME
+    try {
+        $env:CODEX_HOME = "$env:USERPROFILE\.codex-deepseek"
+        & codex @args
+    } finally {
+        if ($null -eq $oldHome) {
+            Remove-Item Env:CODEX_HOME -ErrorAction SilentlyContinue
+        } else {
+            $env:CODEX_HOME = $oldHome
+        }
+    }
+}
 ```
 
 
