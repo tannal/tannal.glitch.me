@@ -1,19 +1,25 @@
 
+男：法定 63，弹性区间大约 60–66
+女（原 55 档）：法定 58，弹性大约 55–61
+女（原 50 档）：法定 55，弹性大约 50–58
+
 半导体行业，工业链外贸出口行业，跨境电商，基础教育k12 sat和成人教育，学外语语言人文艺术行业，物流行业运客运商品
 
 80% 的常规业务型互联网产品（电商、社交、SaaS、支付、外卖、企业 ERP）来说，是的
 
+打车 外卖 到店 家政
+
 [Weekly report 9]
 
-Worked hours: 25h:00min
+Worked hours: 35h:00min
 
 Tasks:
 
-Fixing the imagecache listeners leak reported by rego [1][2]
+Fuzzing ladybird with my servo-fuzzing setup and found two panic [1]
+
+I think servo-fuzzing can also serve ladybird or any new web engines in the future.
 
 Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [3]
-
-**A ContextLifecycleObserver is deisgned for a couple of objects like OfflineAudioContext, Bluetooth, Worklet, IndexDB, and Martin's repo etc** [4]
 
 4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [5].
 
