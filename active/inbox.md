@@ -1,4 +1,43 @@
 
+半导体行业，工业链外贸出口行业，跨境电商，基础教育k12 sat和成人教育，学外语语言人文艺术行业，物流行业运客运商品
+
+80% 的常规业务型互联网产品（电商、社交、SaaS、支付、外卖、企业 ERP）来说，是的
+
+[Weekly report 9]
+
+Worked hours: 25h:00min
+
+Tasks:
+
+Fixing the imagecache listeners leak reported by rego [1][2]
+
+Fixing AudioContext and oscillator leaks in servo, current implementation still feels ad hoc, we need a better design, two more leaks fixed [3]
+
+**A ContextLifecycleObserver is deisgned for a couple of objects like OfflineAudioContext, Bluetooth, Worklet, IndexDB, and Martin's repo etc** [4]
+
+4 issues found by tannal/servo-fuzzing scripts on my Github Codespaces [5].
+
+Next:
+
+**Whether runner/executor should be shared between discovery process and PR gating in servo, or Servo should has its own runner for replay the bundles.**
+
+Looking into the next problems in the servo leaks repo, now 4/(15+1).
+
+Investigate rego's another report if I have more time. [6]
+
+Links:
+
+[1] https://github.com/servo/servo/issues/50691
+
+[2] 
+
+[3] https://github.com/tannal/servo/compare/main...fix-audio-context-adhoc
+
+[4] https://github.com/tannal/servo/compare/main...fix-audio-context-document-teardown
+
+[5] https://github.com/tannal/servo-fuzzing/issues/
+
+[6] https://github.com/mrobinson/servo-leaks/issues/3
 
 # 2026-12-10
 
@@ -78,8 +117,6 @@ https://www.modular.com/company/careers?utm_source=chatgpt.com#open-roles
 https://career.huawei.com/cn/job-details?advertisementId=42126&utm_source=chatgpt.com
 
 技术路线 → 开源项目 → 核心开发者 → 背后公司 → 在招岗位
-
-半导体行业，工业链外贸出口行业，跨境电商，基础教育k12 sat和成人教育，学外语语言人文艺术行业，物流行业运客运商品
 
 晶圆厂的上游是chip designer吧？上游估计有很多岗位？
 
