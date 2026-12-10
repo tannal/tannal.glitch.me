@@ -1,6 +1,31 @@
 
 # 2026-12-10
 
+https://yue.noizai.net/
+
+能“做出来”不再加分，能“验出来”和“兜得住”才给晋升。
+
+更早对真实业务结果（而不只是中间产物）负全责
+
+80% 的常规业务型互联网产品（电商、社交、SaaS、支付、外卖、企业 ERP）来说，是的
+数据库 + 中间件 + 业务代码
+
+AI 推理与大模型服务
+搜广推核心引擎
+大型网游 / 竞技游戏后端
+实时音视频与直播（RTC）
+高频交易与交易所撮合引擎
+
+请求在碰到你的业务代码或 API 网关之前，先要穿过 Anycast BGP 路由、全局 DNS 调度、CDN 边缘节点、抗 DDoS 清洗集群、四层负载均衡（LVS / Maglev / Katran eBPF）和七层代理。
+
+而是跑在 Kubernetes / Borg 调度器、虚拟化层（KVM / Firecracker MicroVM）、软件定义网络（SDN）、以及底层分布式文件/对象存储（Colossus / Ceph / S3） 之上。
+
+全链路分布式追踪、日志与指标采集管线、自动化发布与灰度回滚、配置中心与动态开关、混沌工程故障注入、以及零信任身份认证（IAM / mTLS）。
+
+#50470
+
+./mach test-wpt --no-headless --pause-after-test tests/wpt/tests/selection/placeholder-not-selectable.html
+
 ../servo/target/release/servoshell --pref mathml_core_enabled=true https://fred-wang.github.io/MathFonts/mozilla_mathml_test/?fontFamily=FiraMath
 
 # 2026-12-09
