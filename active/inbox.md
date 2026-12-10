@@ -1,5 +1,13 @@
 
 
+
+
+devin forward f05321f485ac499ab2d3db3c3394ecd7 8765
+
+codex remote-control pair
+
+codex remote-control
+
 # 创建完全独立的 Codex 目录
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.codex-deepseek"
 
