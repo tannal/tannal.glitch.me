@@ -1,4 +1,6 @@
 
+我也不知道为什么通信协议设计成 ws，可能是简单吧，应该有更好的方案吧？ rustdesk的relay通信和p2p打洞怎么设计的？
+
 https://github.com/zed-industries/zed/pull/63068?utm_source=chatgpt.com
 
 每个人不再只是互联网服务的使用者，而是拥有自己的计算节点、数据、身份、服务和 Agent 的网络参与者。
