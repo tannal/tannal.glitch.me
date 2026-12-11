@@ -1,6 +1,12 @@
 
 
+研发是在扩知识边界；其他岗位大多不是在「搬运知识」，而是在 用知识改变现实、做决策、交付结果、维持协作。
 
+大量高价值信息分散在特定时间与地点的交易现场——敏锐地察觉某处存在错配，并将现有工具拼装成新的商业闭环，本身就是高烈度的组合创新，甚至比许多增量型学术论文更具现实穿透力。
+
+codex remote-control -c 'approval_policy="never"' -c 'sandbox_mode="danger-full-access"' start
+
+DevToolsActivePort
 
 devin forward f05321f485ac499ab2d3db3c3394ecd7 8765
 
