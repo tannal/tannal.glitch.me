@@ -1,4 +1,5 @@
 
+https://github.com/zed-industries/zed/pull/63068?utm_source=chatgpt.com
 
 每个人不再只是互联网服务的使用者，而是拥有自己的计算节点、数据、身份、服务和 Agent 的网络参与者。
 
