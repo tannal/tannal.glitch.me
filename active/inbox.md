@@ -1,6 +1,6 @@
 
 
-
+https://mori-link.alikehorn32.chatgpt.site/#campus
 
 adb.exe tcpip 5073
 
