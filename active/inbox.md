@@ -1,4 +1,6 @@
 
+adb.exe tcpip 5073
+
 https://github.com/GHSaiMo/antigravity-mobile/issues/152
 
 curl.exe -fsSL https://dl.google.com/android/cli/latest/windows_x86_64/install.cmd -o "%TEMP%\i.cmd" && "%TEMP%\i.cmd"
