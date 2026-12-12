@@ -1,4 +1,10 @@
 
+https://github.com/GHSaiMo/antigravity-mobile/issues/152
+
+curl.exe -fsSL https://dl.google.com/android/cli/latest/windows_x86_64/install.cmd -o "%TEMP%\i.cmd" && "%TEMP%\i.cmd"
+
+taskkill /F /IM ctfmon.exe /IM TextInputHost.exe /IM ChsIME.exe 2>$null; Start-Process ctfmon.exe
+
 国内 DeepSeek / Kimi / GLM / Qwen 已是第一梯队，和国外一线在不同维度互有胜负；混元在追，豆包偏产品与多模态；小微/点点是入口产品。DeepSeek Harness 原生友好 DeepSeek，并支持 Kimi、GLM 以及 OpenAI/Anthropic；Qwen、混元、豆包多靠兼容 API 接入，不是不能用，而是配置方式不同。
 
 我也不知道为什么通信协议设计成 ws，可能是简单吧，应该有更好的方案吧？ rustdesk的relay通信和p2p打洞怎么设计的？
