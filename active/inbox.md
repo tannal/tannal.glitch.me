@@ -1,4 +1,7 @@
 
+
+
+
 adb.exe tcpip 5073
 
 https://github.com/GHSaiMo/antigravity-mobile/issues/152
