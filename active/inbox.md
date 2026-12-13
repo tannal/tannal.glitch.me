@@ -90,8 +90,6 @@ Servo-fuzzing can also serve ladybird or any new web engines in the future.
 
 Next:
 
-**Whether runner/executor should be shared between discovery process and PR gating in servo, or Servo should has its own runner for replay the bundles.**
-
 Looking into the next problems in the servo leaks repo, now 4/(15+1).
 
 Investigate rego's another report if I have more time. [6]
@@ -100,15 +98,13 @@ Links:
 
 [1] https://github.com/servo/servo/issues/50691
 
-[2] 
+[2] https://github.com/tannal/servo-fuzzing/issues/45
 
 [3] https://github.com/tannal/servo/compare/main...fix-audio-context-adhoc
 
 [4] https://github.com/tannal/servo/compare/main...fix-audio-context-document-teardown
 
-[5] https://github.com/tannal/servo-fuzzing/issues/
-
-[6] https://github.com/mrobinson/servo-leaks/issues/3
+[5] https://github.com/mrobinson/servo-leaks/issues/3
 
 # 2026-12-10
 
