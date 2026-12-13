@@ -1,3 +1,10 @@
+
+
+cat 文件名 | xclip -selection clipboard
+
+agy plugin install https://github.com/googlecolab/google-colab-cli
+
+
 # 2026-12-13
 
 [Weekly report 9]
