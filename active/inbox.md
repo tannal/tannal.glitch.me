@@ -1,5 +1,7 @@
 
 
+
+
 https://github.com/settings/education/benefits?utm_source=chatgpt.com
 
 Your benefits will expire on November 13, 2028.
@@ -29,11 +31,11 @@ Fuzzing ladybird with my servo-fuzzing setup and found two panic [1] [2]
 
 Next:
 
-Investigate about:memory in servo, and memory reportor
+Reading File API, Fetch API and Beacon API spec and fix #49528 [5]
 
 Looking into the next problems in the servo leaks repo, now 6/(15+1) fixed.
 
-Investigate rego's another report. [6]
+Investigate about:memory in servo, and rego's another report [6]
 
 Links:
 
@@ -45,7 +47,7 @@ Links:
 
 [4] https://github.com/tannal/servo/compare/main...fix-audio-context-document-teardown
 
-[5] 
+[5] https://github.com/servo/servo/issues/49528/
 
 [6] https://github.com/mrobinson/servo-leaks/issues/3
 
