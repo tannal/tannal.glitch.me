@@ -1,5 +1,15 @@
 
 
+
+google-chrome \
+  --user-data-dir="$HOME/.local/share/chrome-boss-work" \
+  --no-first-run \
+  --no-default-browser-check \
+  --remote-debugging-port=0 \
+  --no-proxy-server \
+  --disable-blink-features=AutomationControlled \
+  'https://www.zhipin.com/web/user/'
+
 2026 is the year of Agent
 2027 is the year of SSI
 2028 is the year of AI Safety
