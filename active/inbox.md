@@ -12,7 +12,7 @@ Worked hours: 31h:15min
 
 Tasks:
 
-Fuzzing ladybird with my servo-fuzzing setup and found two panic issues [1] [2]
+Introduce the `LifecycleObserver ` in Servo [1]
 
 Bisect process in servo-fuzzing: Backward exponential search to find a range where the bug introduced, then a binary search narrrow the lists down to a few commits.
 
@@ -32,7 +32,7 @@ Investigate about:memory and memory observability in servo, and rego's another r
 
 Links:
 
-[1] https://github.com/LadybirdBrowser/ladybird/issues/17304
+[1] https://github.com/servo/servo/pull/50851
 
 [2] https://github.com/LadybirdBrowser/ladybird/issues/17483
 
