@@ -1,5 +1,9 @@
 
 
+2026 is the year of Agent
+2027 is the year of SSI
+2028 is the year of AI Safety
+
 https://x.com/therceman/status/2131005137946661351?referrer=grok-com
 
 [Weekly report 10]
