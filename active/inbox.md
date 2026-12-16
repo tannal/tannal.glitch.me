@@ -1,6 +1,12 @@
 
 
 
+谁会付钱（市场/选品）
+他们在哪出现（触达/渠道）
+为何选你（产品+话术）
+单次触达是否回本（流量成本 vs LTV）
+
+
 google-chrome \
   --user-data-dir="$HOME/.local/share/chrome-boss-work" \
   --no-first-run \

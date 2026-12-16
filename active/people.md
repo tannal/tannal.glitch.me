@@ -1,5 +1,48 @@
 
 
+和 **@yihui_indie（熠辉）** 同类的，大致是：**自己做产品 / 公开构建 / 中文圈、常讲 AI·出海·变现**。下面按方向列一批在 X 上常被点名的账号（名单会变，以主页为准）。
+
+### 更贴近：AI 产品 + 公开构建
+
+| 账号 | 为何同类 |
+|------|----------|
+| [**@bourneliu66**](https://x.com/bourneliu66) 刘小排 | AI 产品实操（如 Raphael 等），流量与订阅打法，常被当作产品向标杆 |
+| [**@chunxiangai**](https://x.com/chunxiangai) 赵纯想 | 垂直 AI 工具（编剧等），避开纯红海、讲落地 |
+| [**@indie_maker_fox**](https://x.com/indie_maker_fox) Fox | 海外 SaaS / 模板、Build in Public |
+| [**@AI_Jasonyu**](https://x.com/AI_Jasonyu) 鱼总聊AI | 出海 SaaS、订阅与付费墙等案例 |
+| [**@hudijiang**](https://x.com/hudijiang) SIM｜独立开发 | 独立开发 + AI，日常向 |
+
+### 出海 / SEO / 选品（流量侧，和 BizPeel 信息差互补）
+
+| 账号 | 为何值得看 |
+|------|------------|
+| [**@gefei55**](https://x.com/gefei55) 哥飞 | 网站出海、SEO、关键词与站点运营，教程量大 |
+| 各类「网站出海记账 / 小工具」博主 | 如社区名单里的小耳朵、赫兹等（以当下活跃为准） |
+
+### App / 工具向独立开发（少讲课、多重产品）
+
+| 账号 | 风格 |
+|------|------|
+| [**@waylybaye**](https://x.com/waylybaye) Baye | 付费小工具、长期收钱的选品 |
+| [**@liuyi0922**](https://x.com/liuyi0922) 61 | 生活效率类全球付费矩阵 |
+| [**@hzlzh**](https://x.com/hzlzh) 自力 | 跟系统能力卡位做工具 |
+
+### 怎么自己在 X 上继续挖
+
+1. 打开 [**@yihui_indie**](https://x.com/yihui_indie) → **Following**，筛 bio 含「独立开发 / indie / 出海 / SaaS」。  
+2. 搜：`独立开发`、`build in public`、`出海 SEO`、`AI SaaS`（中文检索一般，用 **关注链** 更有效）。  
+3. 看谁在 **晒产品链接 + 收入/实验**，少看只转发大厂新闻的号。  
+4. 英文圈可另加 classic indie（Pieter Levels 一类）作对照，和中文「课+产品+社媒」混合体不完全一样。
+
+### 使用建议
+
+- **学产品与 Skills 变现** → 小排、纯想、熠辉、Fox  
+- **学流量** → 哥飞 + 出海记账博主  
+- **学选品与长期付费** → Baye、61 等 App 向  
+
+**一句话**：同类核心圈是 **刘小排、赵纯想、哥飞、Fox、鱼总** 等「有产品、公开说过程」的账号；从熠辉的关注列表顺着点，比关键词搜索更快找到下一批。
+
+
 我理解你想找的不是普通的 AI 教授名单，而是 **Azalia Mirhoseini 这种跨越顶尖大学、学术研究、工业界核心 AI 实验室，最后成为教授、研究负责人或创业者的人。**
 
 这类人的职业轨迹很有研究价值，因为他们往往同时具备三种能力：
