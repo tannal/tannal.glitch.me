@@ -1,5 +1,7 @@
 
 
+https://www.upwork.com/freelance-jobs/apply/Amazon-Marketplace-Operations-Specialist-Long-Term_~022127693991572721045/?utm_source=chatgpt.com
+
 Concat,OpenReel
 
 有一种商业模式是不卖token，卖token之上的服务也就是，企业内部叫报销token，市场上人们是愿意为token付费的，但是绝大多数人根本不知道token怎么用来帮助他们，所以就可以和开源一样的思路我们不卖代码，redhat不卖linux发行版卖的是企业服务
