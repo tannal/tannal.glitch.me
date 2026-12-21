@@ -36,7 +36,7 @@ Worked hours: 25h:15min
 
 Tasks:
 
-Opened a draft PR for `LifecycleObserver ` in Servo, fixed a panic that websocket `context_destroyed` can not queue a HTML/script task when the document is destroyed.[1]
+Opened a draft PR for `LifecycleObserver` in Servo, fixed a panic that websocket `context_destroyed` can not queue a HTML/script task when the document is destroyed.[1]
 
 For tannal/servo-fuzzing, the success of the project is the daily fuzzing job should find most of the panic/crash in servo that someone must run the scripts themself before the project.
 
