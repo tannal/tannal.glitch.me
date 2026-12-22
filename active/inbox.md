@@ -1,6 +1,10 @@
 
 
 
+$env:Path += ";$env:LOCALAPPDATA\agy\bin"
+agy --remote-control
+
+
 https://jobs.dover.com/?q=engineer&locationType=REMOTE&jobId=d7033f32-4b30-4784-8b3c-4aeda2b73c85
 
 
