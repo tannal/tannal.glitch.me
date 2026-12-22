@@ -1,6 +1,40 @@
 
+I have experience working with distributed open-source engineering teams, particularly through my work with Igalia and the Servo community.
+
+Most of my collaboration happens asynchronously through GitHub pull requests, issue discussions, code reviews, technical specifications, and written updates. I am comfortable working independently, investigating unfamiliar codebases, and keeping others informed about progress and blockers without relying on frequent meetings.
+
+Practices that have worked well for me include:
+
+- Writing detailed PR descriptions with technical context, design decisions, test results, and reproducible examples.
+- Breaking larger tasks into smaller, reviewable changes.
+- Communicating blockers early and providing concrete evidence when discussing technical problems.
+- Maintaining clear written records so that discussions can be resumed across time zones.
+- Using automated tests and CI to make progress independently verifiable.
+
+One challenge is coordinating complex technical discussions across different time zones. I have found that well-structured written communication, minimal reproducible examples, and clear ownership help reduce unnecessary back-and-forth.
+
+I particularly enjoy async environments because they provide time for deep technical work while allowing contributors from different locations to collaborate effectively.
+
+Yes. I have been actively contributing to several major open-source projects, particularly in Rust systems engineering and web platform infrastructure.
+
+I have contributed to MathML implementation, layout, DOM APIs, and Web Platform Tests. I also built a continuous fuzzing and crash-triage workflow for Servo, covering automated crash detection, deduplication, reproduction, and regression verification. One notable contribution fixed a WebSocket lifecycle memory leak, extending a general lifecycleObserver to automatically clean up resources in servo.
+
+Implemented the TC39 proposal for redeclarable global variables introduced by `eval`, shipped in Firefox 135. Also contributed to CSS Typed OM, Sanitizer API, and MathML.
+
+Implemented MathML hyperlink support across browser engines, including DOM interfaces, hyperlink behavior, and accessibility mappings.
+
+I am currently continuing my work at Igalia through an extension of my Igalia Coding Experience program into March 2027.
 
 
+https://phabricator.services.mozilla.com/differential/query/3_72Td7GtOAA/#R
+
+https://chromium-review.googlesource.com/q/owner:mtan@igalia.com
+
+https://github.com/WebKit/WebKit/pulls?q=is%3Apr+author%3Atannal
+
+https://github.com/servo/servo/pulls?q=author%3Atannal
+
+https://github.com/tannal/servo-fuzzing
 https://github.com/supabase/supabase/tree/master/examples/user-management/nextjs-user-management?utm_source=chatgpt.com
 
 https://github.com/supabase/supabase/tree/master/examples/todo-list/nextjs-todo-list?utm_source=chatgpt.com
