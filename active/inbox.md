@@ -1,5 +1,6 @@
 
-
+从经济角度看，人类消费的东西远不只是信息。
+电影、音乐、旅游、游戏、美食、体育比赛、游乐园、艺术展览，都在提供某种体验。
 
 $env:Path += ";$env:LOCALAPPDATA\agy\bin"
 agy --remote-control
