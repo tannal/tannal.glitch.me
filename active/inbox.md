@@ -1,9 +1,4 @@
 
-daily.dev
-
-Dreamshift / Proofline / Igalia / Kenn / SerpApi / LFX 2027 Term 1
-
-https://github.com/servo/servo/issues/50077
 
 [Weekly report 11]
 
@@ -37,6 +32,16 @@ Links:
 
 [4] 
 
+
+https://join.yuewen.com/graduate
+
+https://mobilerun.ai/
+
+daily.dev
+
+Dreamshift / Proofline / Igalia / Kenn / SerpApi / LFX 2027 Term 1
+
+https://github.com/servo/servo/issues/50077
 
 https://canonical.com/careers/8456286
 
