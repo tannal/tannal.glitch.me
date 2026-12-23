@@ -11,17 +11,15 @@ Worked hours: 25h:15min
 
 Tasks:
 
-Opened a draft PR for `LifecycleObserver` in Servo, fixed a panic that websocket `context_destroyed` can not queue a HTML/script task when the document is destroyed.[1]
-
-For tannal/servo-fuzzing, the success of the project is the daily fuzzing job should find most of the panic/crash in servo that someone must run the scripts themself before the project.
-
 Tried Asan build of Servo, ran with memory profiler/reporter (with some patch to `heapgraph.rs`) found 3+ new leaks by running thousands of HTMLs by the generators in servo-fuzzing repo, no serious panic found (only a couple of abort)
 
 Next:
 
 Report the issues found with asan build and memory reportor.
 
-Reading File API, Fetch API and Beacon API spec to fix #49528 [2]
+For tannal/servo-fuzzing, the success of the project is the daily fuzzing job should find most of the panic/crash in servo that someone must run the scripts themself before the project.
+
+Another success metrics for my fuzzing is how many open/new issues found by my servo-fuzzing and coverage based fuzzing
 
 Deal with flaky tests and tests need more timeout threshold in servo-fuzzing
 
@@ -33,7 +31,9 @@ Links:
 
 [2] https://github.com/servo/servo/issues/49528/
 
-[3] https://github.com/mrobinson/servo-leaks/issues/3
+[3] https://github.com/servo/servo/issues/51057
+
+[4] 
 
 
 https://canonical.com/careers/8456286
