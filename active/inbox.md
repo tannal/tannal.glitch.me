@@ -1,6 +1,8 @@
 
 daily.dev
 
+Dreamshift / Proofline / Igalia / Kenn / SerpApi / LFX 2027 Term 1
+
 https://github.com/servo/servo/issues/50077
 
 [Weekly report 11]
