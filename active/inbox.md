@@ -1,9 +1,7 @@
 
-
+Dreamshift / Proofline / Igalia / Kenn / SerpApi / LFX 2027 Term 1
 
 1695 Sw Miranda Pl, Troutdale, OR 97060
-
-
 
 [Weekly report 11]
 
