@@ -11,7 +11,7 @@ Tasks:
 
 
 
-GStreamer leaks and BFCache leaks in servo
+GStreamer, BFCache, image cache, devtools leaks in servo
 
 --pref=session_history_max_length=0 / 1 / 20
 
