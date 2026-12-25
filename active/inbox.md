@@ -11,7 +11,9 @@ Tasks:
 
 
 
-Tried Asan build of Servo, ran with memory profiler/reporter (with some patch to `heapgraph.rs`) found 3+ new leaks by running thousands of HTMLs by the generators in servo-fuzzing repo, no serious panic found (only a couple of abort)
+GStreamer leaks and BFCache leaks in servo
+
+--pref=session_history_max_length=0 / 1 / 20
 
 Next:
 
