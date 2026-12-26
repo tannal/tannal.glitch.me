@@ -2,6 +2,11 @@
 
 
 
+
+人类大概仍然会喜欢听故事、欣赏音乐、玩游戏、探索未知、建立关系、表达自己，以及体验现实生活之外的可能性。
+
+
+
 [Weekly report 11]
 
 Worked hours: 25h:15min
@@ -11,6 +16,8 @@ Tasks:
 
 
 GStreamer, BFCache, image cache, devtools leaks in servo
+
+layout-thread/box-tree leaks in servo
 
 --pref=session_history_max_length=0 / 1 / 20
 
