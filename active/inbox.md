@@ -1,5 +1,7 @@
 
 
+
+
 [Weekly report 11]
 
 Worked hours: 25h:15min
@@ -40,7 +42,7 @@ Dreamshift / Proofline / Igalia / Kenn / SerpApi / LFX 2027 Term 1
 
 Zed → Delta
 
-
+https://job-boards.greenhouse.io/calif/jobs/4529944009
 
 
 “观众不在乎真假”在娱乐领域确实很普遍，因为大家本来就是去买幻觉和情绪的；但它几乎只在“不影响现实决策”的安全区里成立。 只要一旦从纯段子滑向公共事实、看病吃药或掏钱消费，“演得挺开心就无所谓”的默契就会立刻破裂。
