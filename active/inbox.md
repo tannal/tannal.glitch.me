@@ -1,5 +1,7 @@
 
 
+sudo bash "$HOME/.local/opt/rust-computer/trial2/update-trial.sh"
+
 ssh -NT \
   -o ServerAliveInterval=30 \
   -o ServerAliveCountMax=3 \
