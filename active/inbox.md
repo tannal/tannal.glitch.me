@@ -1,6 +1,11 @@
 
 
-
+ssh -NT \
+  -o ServerAliveInterval=30 \
+  -o ServerAliveCountMax=3 \
+  -o ExitOnForwardFailure=yes \
+  -R 0.0.0.0:2222:127.0.0.1:22 \
+  server
 
 
 人类大概仍然会喜欢听故事、欣赏音乐、玩游戏、探索未知、建立关系、表达自己，以及体验现实生活之外的可能性。
