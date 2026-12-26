@@ -1,3 +1,2077 @@
+# 2026-12-26
+
+设置
+https://chatgpt.com/settings/usage?tab=overview
+
+Self-Improving Training     Thinking
+https://arxiv.org/pdf/2601.21343
+
+Implementing Reliable and Secure Raspberry Pi Network Boot
+https://www.theseus.fi/server/api/core/bitstreams/00e67442-764a-42df-bc6c-c1e9647bae51/content#page=2
+
+Magenta RealTime 3: A Full-Duplex Live Accompaniment Model
+https://magenta.withgoogle.com/magenta-realtime-3?utm_source=chatgpt.com
+
+风云办公PPT模板
+https://ai.nju.edu.cn/rinc/publish/download/graduate/LYH_.pdf?utm_source=chatgpt.com#page=1
+
+Automated Fuzzing · Issue #45946 · servo/servo
+https://github.com/servo/servo/issues/45946
+
+收入榜：谁的收入，正在起飞 | BizPeel
+https://bizpeel.com/zh/trending
+
+北京光之域科技有限公司-Tara
+https://taraai.cn/
+
+Pull requests · servo/servo
+https://github.com/servo/servo/pulls
+
+Home - Devin
+https://app.devin.ai/
+
+moonbit-community
+https://github.com/moonbit-community
+
+script, media: Close audio ctx & media elements on doc unload and tab close by sabbCodes · Pull Request #49504 · servo/servo
+https://github.com/servo/servo/pull/49504/changes#diff-361eb1de92639a6b38b2007ceaa4ccd4a6c251110ecaf55c278757f33470ae39
+
+Issues · GHSaiMo/antigravity-mobile
+https://github.com/GHSaiMo/antigravity-mobile/issues
+
+itsbalamurali/gpui-mobile: Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)
+https://github.com/itsbalamurali/gpui-mobile/tree/main
+
+gpui_ios: Add iOS platform backend by Anthony-Eid · Pull Request #63068 · zed-industries/zed
+https://github.com/zed-industries/zed/pull/63068?utm_source=chatgpt.com
+
+Try: Linux WPT for fix-audio-context-document-teardown · tannal/servo@ef39925
+https://github.com/tannal/servo/actions/runs/46373257949/job/141702858798
+
+Expand scope of BiDi to cover LLM-driven browsers / agentic use cases · Issue #1164 · w3c/webdriver-bidi
+https://github.com/w3c/webdriver-bidi/issues/1164?utm_source=chatgpt.com
+
+langx/langx: We connect language learners worldwide. Practice and immerse yourself in different languages.
+https://github.com/langx/langx
+
+Unable to proceed past Cloudflare Turnstile · Issue #34320 · servo/servo
+https://github.com/servo/servo/issues/34320
+
+Servo TSC Meeting January 2027 · Issue #258 · servo/project
+https://github.com/servo/project/issues/258
+
+Uplers | Login
+https://platform.uplers.com/login
+
+GC array.get in loops is ~2x slower than V8 due to per-access size traps · Issue #15779 · bytecodealliance/wasmtime
+https://github.com/bytecodealliance/wasmtime/issues/15779
+
+设置
+https://chatgpt.com/settings/usage?tab=overview
+
+net: Do not rasterize svg images multiple times if they are close in size by Narfinger · Pull Request #50699 · servo/servo
+https://github.com/servo/servo/pull/50699
+
+indexeddb: Update index data in indexeddb backend by arihant2math · Pull Request #50391 · servo/servo
+https://github.com/servo/servo/pull/50391
+
+dend/guildbridge: 🏰 Remotely hosted MCP server for Discord
+https://github.com/dend/guildbridge?utm_source=chatgpt.com
+
+Calif | Hackers gonna hack
+https://calif.io/jobs
+
+Job Application for Security Engineer, Penetration Testing (Europe) at Calif
+https://job-boards.greenhouse.io/calif/jobs/4529944009
+
+Job Application for Security Engineer, Penetration Testing (Europe) at Calif
+https://job-boards.greenhouse.io/calif/jobs/4529944009
+
+2024_Hughes_Jake_1763795_ethesis.pdf
+https://kclpure.kcl.ac.uk/ws/portalfiles/portal/269314102/2024_Hughes_Jake_1763795_ethesis.pdf?utm_source=chatgpt.com
+
+bug-ops/mcpls: Universal MCP to LSP bridge - expose Language Server Protocol capabilities as MCP tools for AI agents
+https://github.com/bug-ops/mcpls
+
+Servo 网站地图 · 原文证据工作台
+https://open-source-reader-nov15.alikehorn32.chatgpt.site/servo-websites
+
+CluvexStudio/Strata: An open-source file manager for Android: two panes, archives, APK and DEX editing, a code editor, network storages and an encrypted vault. No ads, no accounts, no tracking.
+https://github.com/CluvexStudio/Strata
+
+Adventures in Video Conferencing Part 3: The Even Wilder World of WhatsApp - Project Zero
+https://projectzero.google/2018/12/adventures-in-video-conferencing-part-3.html?utm_source=chatgpt.com
+
+#OBTS v8.0: Trainings
+https://objectivebythesea.org/v8/trainings.html?utm_source=chatgpt.com
+
+openbin-ai/binny: BINNY: an open source agent harness for reverse engineering. Plug in any model, or a local one.
+https://github.com/openbin-ai/binny?utm_source=chatgpt.com
+
+zeronsh/zeron: A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
+https://github.com/zeronsh/zeron
+
+servo/servo: Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+https://github.com/servo/servo
+
+net: Do not rasterize svg images multiple times if they are close in size by Narfinger · Pull Request #50699 · servo/servo
+https://github.com/servo/servo/pull/50699
+
+规划从内核开始的 Rust 学习系统
+https://chatgpt.com/local/01a2b0cd-5db0-7221-96fd-db639e17514a?hostId=remote-control%3Aenv_e_6b1b3a6677c8832495713e5d1bd390cd
+
+你的开源工作台
+https://open-source-reader-nov15.alikehorn32.chatgpt.site/
+
+Meet Yue2
+https://yue.noizai.net/
+
+NoizAI/YuE2-Turbo: Fast, concurrent inference for YuE2. Same model and recipe: 1.68× faster per song, 3.31× more songs per GPU.
+https://github.com/NoizAI/YuE2-Turbo/tree/main
+
+2402.04229
+https://arxiv.org/pdf/2402.04229
+
+Plans - Devin
+https://app.devin.ai/org/tannal/settings/plans
+
+dot
+https://chatgpt.com/dots/326011f9b353772a6c8a40491d0da36d7870746a1a546d8fa6e425267116c795~6b0289eb7c808190815237af154e4893
+
+Mori · 遇见同频的人
+https://mori-link.alikehorn32.chatgpt.site/#campus
+
+进迭时空（杭州）科技有限公司 - 社会招聘
+https://app.mokahr.com/social-recruitment/space-t1/67915#/jobs?page=1&pageSize=30&keyword=&anchorName=jobsList
+
+The Creative Studio for AI Video Production | LTX Studio
+https://ltx.io/studio?utm_source=chatgpt.com
+
+DeepSeek V4.1 Flash 1214 Uncensored: uncensored API, price and benchmarks · OpenUncensored
+https://openuncensored.com/models/deepseek-v4.1-flash-1214-uncensored
+
+Stitch - Projects
+https://stitch.google.com/projects/15844508639672249355?utm_source=chatgpt.com
+
+Add parser, computed value and serialization stub implementation of display: math (no layout changes) by Ahmad-S792 · Pull Request #82929 · WebKit/WebKit
+https://github.com/WebKit/WebKit/pull/82929
+
+Stanford ILIAD
+https://iliad.stanford.edu/
+
+常见问题 - 飞书云文档
+https://jxog8b3tny.feishu.cn/wiki/JnTLwwAgViNT3cklP68cO8XrnAd
+
+asigalov61/galaxymidi: The largest and most comprehensive MIDI dataset in the known galaxy
+https://github.com/asigalov61/galaxymidi/tree/main
+
+Amazon EC2 Mac 实例 — Amazon Web Services
+https://aws.amazon.com/cn/ec2/instance-types/mac/?utm_source=chatgpt.com
+
+Browser Use: Stealth Browser Infrastructure for AI Agents
+https://browser-use.com/
+
+magenta/mt3: MT3: Multi-Task Multitrack Music Transcription
+https://github.com/magenta/mt3
+
+zed-industries/embedded_gpui: An experimental UI plugin API base for Zed
+https://github.com/zed-industries/embedded_gpui?utm_source=chatgpt.com
+
+Changing How We Develop Ladybird - Ladybird
+https://ladybird.org/posts/changing-how-we-develop-ladybird/
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh
+
+Check Computer Tab Screenshot - Devin
+https://app.devin.ai/sessions/f05321f485ac499ab2d3db3c3394ecd7?tab=browser
+
+zhuobichen/weflow-cli: 本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（MCP 兼容）
+https://github.com/zhuobichen/weflow-cli/tree/master
+
+Session 桌面入口与硬件配置 - Devin
+https://app.devin.ai/sessions/125c7c7cfc534cfd8f375899c68c3eff?tab=browser
+
+短信验证
+https://entryhz.qiye.163.com/static/login/newrisk/risk_2fa.html?hl=zh_CN&all_secure=1&webmailhost=mail.nenu.edu.cn&uid=tanm146@nenu.edu.cn&cert=1&ch=&riskToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI4YzBhZWMzNy03YjU1LTQ5YjUtYjU1Zi1lYTMyNzJlMTQ1NmIiLCJzdWIiOiJ0YW5tMTQ2QG5lbnUuZWR1LmNuIiwiaWF0IjoxNzk0NTU1MjcyLCJpc3MiOiJ1cnMiLCJleHAiOjE3OTQ2NDE2NzIsImRhdGEiOnsidCI6OCwiaXAiOiIxMTMuMTAyLjIyNi4xNzkiLCJybCI6Miwib2lkIjoiYTViNTUxMWI2NzQwMjk1OCIsImFpZCI6ImY5YzM0MmYyMWMwNGUwMjRjYzI1OGY0ODg3MGI4NThmIiwidGlkIjoiYzIyZTkwODJlYzM2In19.nTMGWdClx_jdrw2tr0BwKXID5c7xq2s2ycB7yigOMAI&riskVerify=mobile&domain=nenu.edu.cn&account_name=tanm146&mobile=(86)1357****245
+
+HexHive/Gramatron: Coverage-guided grammar aware fuzzer that uses grammar automatons
+https://github.com/HexHive/Gramatron
+
+这些人是否在Twitter、Hacker News和互联网上活跃 - Grok
+https://grok.com/c/a0b1366e-6c03-49e0-8847-a6fd15e91c64?rid=a9a9a488-44f5-42d9-a14f-637afe414cd3
+
+(3164) Discord | #announcements | Typst
+https://discord.com/channels/1054443721975922748/1069937650125000807
+
+Quickstart - ascii
+https://docs.ariana.dev/box/quickstart#install-the-cli
+
+语义可感知的灰盒编译器模糊测试.pdf
+file:///C:/Users/tannal/Downloads/%E8%AF%AD%E4%B9%89%E5%8F%AF%E6%84%9F%E7%9F%A5%E7%9A%84%E7%81%B0%E7%9B%92%E7%BC%96%E8%AF%91%E5%99%A8%E6%A8%A1%E7%B3%8A%E6%B5%8B%E8%AF%95.pdf
+
+nautilus-fuzz/nautilus: A grammar based feedback Fuzzer
+https://github.com/nautilus-fuzz/nautilus
+
+ci: add automated DSH dependency upgrade bot by tannal · Pull Request #1 · tannal/antigravity-dsh
+https://github.com/tannal/antigravity-dsh/pull/1
+
+Semifinal Competition – aicyberchallenge.com
+https://aicyberchallenge.com/semifinal-competition/
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+rustdesk/uptime
+https://github.com/rustdesk/uptime
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Botiverse
+https://github.com/botiverse/
+
+Page not found · GitHub
+https://github.com/botiverse/wx-cli
+
+claude IPO - Google 搜索
+https://www.google.com/search?q=claude+IPO&oq=claude+IPO&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIGCAgQABgeMgYICRAAGB7SAQgzMTA0ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8
+
+Billing Usage
+https://github.com/settings/billing/usage?period=3&group=2&customer=11750961&query=product:codespaces
+
+Enable fuzzing PR gate and bump runner revision (fuzzing) · tannal/servo@47fab0b
+https://github.com/tannal/servo/actions/runs/44024436232
+
+未命名绘图 - draw.io
+https://app.diagrams.net/
+
+收件箱 (3) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+antigravity.google
+https://antigravity.google/
+
+antigravity.google.com
+https://antigravity.google.com/
+
+八仙！-免费在线观看-爱壹帆
+https://www.iyf.tv/play/8aZsQlwuJ1E
+
+Plans - Devin
+https://app.devin.ai/org/tannal/settings/plans
+
+boat vs other providers | boat
+https://boat.dev/compare
+
+boa-dev/boa: Boa is an embeddable Javascript engine written in Rust.
+https://github.com/boa-dev/boa
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+boat.dev
+https://boat.dev/dashboard?tab=environment
+
+Managed Cloud: remote_desktop enabled but browser/Desktop control tools absent after viewer open and restart · Issue #60783 · openai/codex
+https://github.com/openai/codex/issues/60783
+
+week6.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/reports/week6.pdf
+
+github.com/tannal/NENU-Thesis-Typst/tree/thesis-revision
+https://github.com/tannal/NENU-Thesis-Typst/tree/thesis-revision
+
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/thesis.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/thesis.pdf
+
+wpt.fyi
+https://wpt.fyi/results/?label=experimental&label=master&aligned
+
+app.runwayml.com
+https://app.runwayml.com/video-tools/teams/guest/ai-tools/generate
+
+sagiri.substack.com
+https://sagiri.substack.com/p/84a
+
+Home
+https://sagiriwiki.web.app/
+
+卡钦斯基：论工业社会及其未来 | 左素生
+https://z.arlmy.me/Wiki/library/Original_Kaczynski_IndustrialSocietyAndItsFuture.html
+
+www.iyf.tv
+https://www.iyf.tv/play/6rCfqz37jLG
+
+ai-beyond.tannal2409.workers.dev
+https://ai-beyond.tannal2409.workers.dev/en/
+
+www.bilibili.com
+https://www.bilibili.com/
+
+LibWeb: Cloudflare Turnstile differences between us and other engines · Issue #226 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/226
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+auth.runwayml.com
+https://auth.runwayml.com/interaction/JM2x-SjpruX_cmdV4OLRF8L5h1iBnMKOEqRNrLeu6ep/register
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+web.descript.com
+https://web.descript.com/authenticate?redirect_url=https%3A%2F%2Fweb.descript.com%2F%3Fsign_up%3Dtrue
+
+github.com/tannal/NENU-Thesis-Typst/tree/thesis-revision
+https://github.com/tannal/NENU-Thesis-Typst/tree/thesis-revision
+
+boat vs other providers | boat
+https://boat.dev/compare
+
+Codespaces
+https://github.com/settings/codespaces
+
+Cargo Build Timings — servoshell 0.8.0, servoshell 0.8.0
+file:///C:/Users/tannal/tannalwork/projects/worktrees/servo/plain-shrew/servo/target/cargo-timings/cargo-timing-20261123T045513634Z-53062d56ca4b1dab.html
+
+Cargo Build Timings — servoshell 0.8.0, servoshell 0.8.0
+file:///C:/Users/tannal/tannalwork/projects/worktrees/servo/plain-shrew/servo/target/cargo-timings/cargo-timing-20261123T045513634Z-53062d56ca4b1dab.html
+
+All workflows
+https://github.com/tannal/servo/actions
+
+Bump new servo-fuzzing and bundle (fuzzing) · tannal/servo@1b06cee
+https://github.com/tannal/servo/actions/runs/45118946951
+
+Issues · servo/servo
+https://github.com/servo/servo/issues?q=is%3Aissue+state%3Aopen+CI
+
+Bump new servo-fuzzing and bundle (fuzzing) · tannal/servo@1b06cee
+https://github.com/tannal/servo/actions/runs/45118946951/job/137508185575
+
+Comparing servo:main...tannal:fuzzing-try · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fuzzing-try?expand=1
+
+colab.research.google.com
+https://colab.research.google.com/drive/17ystGbjJGLxppKjA_5QqeBKLNlGHmdL-#scrollTo=hVuZwF7xHxEV
+
+devin.ai
+https://devin.ai/cli
+
+docs.devin.ai
+https://docs.devin.ai/cli#windows
+
+Bump new servo-fuzzing and bundle (fuzzing) · tannal/servo@6d6fce6
+https://github.com/tannal/servo/actions/runs/45127279267/job/137534599231
+
+127.0.0.1
+http://127.0.0.1:61890/callback?code=92H8bZ40njYFwJshUspHFqrjVhlGEBqlRJJjpL8DrXo&state=699aa91d-62f4-40e6-885a-5dffd44ae9cd
+
+Bump new servo-fuzzing and bundle (fuzzing) · tannal/servo@dde1de3
+https://github.com/tannal/servo/actions/runs/45131454759/job/137547863040
+
+Bump new servo-fuzzing and bundle (fuzzing) · tannal/servo@3cf4514
+https://github.com/tannal/servo/actions/runs/45136388833/job/137571039560
+
+translate.google.com
+https://translate.google.com/?sl=auto&tl=en&text=%E5%9B%9E%E5%A3%B0&op=translate
+
+Announcing the Cloudflare Browser Developer Program | Cloudflare Blog
+https://blog.cloudflare.com/announcing-the-cloudflare-browser-developer-program/?utm_campaign=cf_blog&utm_source=linkedin&utm_medium=organic_social&utm_content=20250818
+
+tannal/servo at wasm-chat
+https://github.com/tannal/servo/tree/wasm-chat
+
+Authorize SSH access - Devin
+https://app.devin.ai/ssh/authorize?sid=CnOSrO7pxOBRYXtzFS18aw
+
+Computer tab missing in Devin Cloud sessions (macOS VM) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#sent/FMfcgzQjgztTzwptJKcFdKVLjgMfrCQb
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+servo-wasm-demos/src/chat.rs at main · tannal/servo-wasm-demos
+https://github.com/tannal/servo-wasm-demos/blob/main/src/chat.rs
+
+Authorize SSH access - Devin
+https://app.devin.ai/ssh/authorize?sid=fwYdu1CjxONEusVXI8SLZw
+
+ghostty.org
+https://ghostty.org/download
+
+Linux · tannal/servo@c75092c
+https://github.com/tannal/servo/actions/runs/45330705805
+
+zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+https://github.com/zed-industries/gpui
+
+电影频道-惊险、浪漫、经典尽在眼前-爱壹帆
+https://www.iyf.tv/movie
+
+boat dashboard
+https://boat.dev/dashboard
+
+Try fuzzing (custom bundle) · tannal/servo@07df92d
+https://github.com/tannal/servo/actions/runs/45346088576
+
+Try fuzzing (custom bundle) · tannal/servo@1c2a053
+https://github.com/tannal/servo/actions/runs/45347217737/job/138284803063
+
+hacks.mozilla.org
+https://hacks.mozilla.org/2026/02/making-webassembly-a-first-class-language-on-the-web/
+
+Try fuzzing (custom bundle) · tannal/servo@1c2a053
+https://github.com/tannal/servo/actions/runs/45347217737/job/138293627434
+
+🔥【省钱百科19】关于Gemini Ultra 5x 20x和Antigravity拼车，你想知道的一切【261104更新420元20x】 - 文档共建 - LINUX DO
+https://linux.do/t/topic/3034696/2
+
+GOOGLE现在这么严吗？新注册GMAIL账号如何难？一定要我发短信？所有环境试了手机号收信也不给？ - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/2817944/2
+
+今天刚注册的，发完短信一直转圈，是不是g了 - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3101810/6
+
+Try: MathML Core HarfRust stretching + layout fixes (Linux build only) · tannal/servo@1ca4f3b
+https://github.com/tannal/servo/actions/runs/45001312955
+
+movie.douban.com
+https://movie.douban.com/subject/36752981/
+
+搜索：三国第一部争洛阳-爱壹帆
+https://www.iyf.tv/search/%E4%B8%89%E5%9B%BD%E7%AC%AC%E4%B8%80%E9%83%A8%E4%BA%89%E6%B4%9B%E9%98%B3
+
+SerenityOS/serenity: The Serenity Operating System 🐞
+https://github.com/SerenityOS/serenity
+
+Ladybird
+https://ladybird.org/
+
+Mohabi - Google 搜索
+https://www.google.com/search?q=Mohabi&oq=Mohabi&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzIyNGowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
+
+dashboard.zed.dev
+https://dashboard.zed.dev/org_01km13vf0h0zb05vr9z9tp7cyf/billing/checkout
+
+Join a Delta thread
+https://delta.dev/threads/thread_01m88cmh98m8aft8qmga8gprj5
+
+Delta — Download
+https://delta.dev/download
+
+《一文读懂：市面上这么多Claude Ultra成品账号 他们到底有哪些区别》 - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3144034
+
+boat vs other providers | boat
+https://boat.dev/compare
+
+tannal/servo: The Servo Browser Engine
+https://github.com/tannal/servo/
+
+source.chromium.org
+https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/renderer/platform/context_lifecycle_notifier.h;l=17?q=ContextLifecycleNotifier&sq=
+
+fix warnings (linux) · tannal/servo@db814b5
+https://github.com/tannal/servo/actions/runs/44701320583
+
+deepseek-ai.github.io
+https://deepseek-ai.github.io/chat-demo/
+
+mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks/tree/main
+
+Releases · Avaneesh-Inamdar/Stream-Tube-Desktop
+https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases
+
+source.chromium.org
+https://source.chromium.org/chromium/chromium/src/+/main:third_party/blink/renderer/platform/context_lifecycle_observer.h;drc=55dc2be2fc6b2b5a3afea862c6d09e90dcde9dcc;l=19
+
+www.1point3acres.com
+https://www.1point3acres.com/home/thread/1193772
+
+axo.dev
+https://axo.dev/
+
+Browser Use
+https://github.com/browser-use/
+
+www.ditto.com
+https://www.ditto.com/pricing
+
+Browser Use Cloud
+https://cloud.browser-use.com/signup?utm_source=chatgpt.com
+
+harmonic.ai
+https://harmonic.ai/pricing
+
+Sign in to Fonzi - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjgzwnDqsNvjmXxrllhrstZXvb
+
+www.linkedin.com
+https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgF0JayKMniUlwAAAaISjAseSA-04yatAJPs48Ka3yIgw-RDEO6ud8F_Cog&_d=d&_f=oauth_3p_login&session_redirect=%2Foauth%2Fv2%2Flogin-success%3Fapp_id%3D223093001%26auth_type%3DAC%26flow%3D%257B%2522state%2522%253A%2522c58d208d-9f7c-4729-bb52-cbf18979c94c%2522%252C%2522creationTime%2522%253A1795607489458%252C%2522currentSubStage%2522%253A0%252C%2522authFlowName%2522%253A%2522generic-permission-list%2522%252C%2522appId%2522%253A223093001%252C%2522redirectUri%2522%253A%2522https%253A%252F%252Fauth%2Efonzi%2Eai%252Fauth%252Fv1%252Fcallback%2522%252C%2522currentStage%2522%253A%2522LOGIN_SUCCESS%2522%252C%2522scope%2522%253A%2522openid%2Bemail%2Bprofile%2Bopenid%2Bemail%2Bprofile%2Br_basicprofile%2522%252C%2522authorizationType%2522%253A%2522OAUTH2_AUTHORIZATION_CODE%2522%257D&cancel_redirect=%2Foauth%2Fv2%2Flogin-cancel%3Fapp_id%3D223093001%26auth_type%3DAC%26flow%3D%257B%2522state%2522%253A%2522c58d208d-9f7c-4729-bb52-cbf18979c94c%2522%252C%2522creationTime%2522%253A1795607489458%252C%2522currentSubStage%2522%253A0%252C%2522authFlowName%2522%253A%2522generic-permission-list%2522%252C%2522appId%2522%253A223093001%252C%2522redirectUri%2522%253A%2522https%253A%252F%252Fauth%2Efonzi%2Eai%252Fauth%252Fv1%252Fcallback%2522%252C%2522currentStage%2522%253A%2522LOGIN_SUCCESS%2522%252C%2522scope%2522%253A%2522openid%2Bemail%2Bprofile%2Bopenid%2Bemail%2Bprofile%2Br_basicprofile%2522%252C%2522authorizationType%2522%253A%2522OAUTH2_AUTHORIZATION_CODE%2522%257D&vcd=AgHR1u4aw2CYCQAAAaISjB3BXOGH9Cc7okz95Wl-QmrdkVttGJwQE_5pBZnp5DsamMf6sV5Kz1xCIe1DeQ-tHpseyhWI3g&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BtA5w%2FhWvQ6CA2ZojRsurkg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1L7Tvqlky7Fsw1
+
+harmonic.ai
+https://harmonic.ai/pricing
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+wx.mail.qq.com
+https://wx.mail.qq.com/home/index?sid=zdV1RYykTTAu6Hd3AK5wZwAA#/list/1
+
+arrange.so — AI agents, human connections
+https://arrange.so/dashboard
+
+grok bot怎么订阅最划算 - Develop - LINUX DO
+https://linux.do/t/topic/3120208/20
+
+【首发】最新批量注册muse教程帖（附muse批量注册muse提示词） - 福利羊毛 - LINUX DO
+https://linux.do/t/topic/3220689/68?tl=en
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Agents · tannal/servo
+https://github.com/tannal/servo/agents?author=tannal
+
+Billing Usage
+https://github.com/settings/billing/usage?period=3&group=0&customer=11750961
+
+www.arrange.so
+https://www.arrange.so/#how-it-works
+
+谷歌Gemini AI 2026黑五，兄弟们坑都替你们踩好了！ - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3234524/6
+
+Google AI Pro 黑五半价开通教程｜$99.99/年 - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3231433
+
+Google AI Pro 黑五简单入手（老用户活动应该结束了已经刷不出来，各位佬别继续冲了） - Develop - LINUX DO
+https://linux.do/t/topic/3244077
+
+Gemini黑五活动（五折）开始辣！ - 前沿快讯 - LINUX DO
+https://linux.do/t/topic/3214691/13
+
+BrowserOS neo: open-source AI browser for Claude Code & Codex
+https://www.browseros.com/
+
+browser-use.com
+https://browser-use.com/pricing
+
+Browser Use Cloud
+https://cloud.browser-use.com/signin
+
+收件箱 (2) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Grok bot 和付费 Muse AI 哪个好用？ - Develop - LINUX DO
+https://linux.do/t/topic/3088147/21?page=2
+
+Devin
+https://app.devin.ai/sessions/92bcc36c8ff846ba84a0ab239f797a24
+
+最近羊毛薅的有点蹬不完了呀… - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3220600/11
+
+独立开发省钱指南 - 购买域名 - Develop - LINUX DO
+https://linux.do/t/topic/2711903/4
+
+All workflows
+https://github.com/tannal/servo-fuzzing/actions
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+Browser Use Cloud
+https://cloud.browser-use.com/signin
+
+checkout.stripe.com
+https://checkout.stripe.com/g/pay/cs_live_bgZDcmmQChsiXo7UJ9yjU5hpu8lQ5vD5yyQ4KUzf7OoY1osWOP2v7x03gS#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNikndnF3bHVgRGZmanBrcSc%2FJ2RmZnFaNFRiRG5WR2ZjQkZrUUZBQycpJ2R1bE5gfCc%2FJ3VuWmlsc2BaMDRWT0Q2cEJLNHVzZGtSSkIzN2JGYnFkfVc3dEBSf0RpaFEzSl9uUEBJPDFGX2kwdXZ8dldPTjZdYGA0ampRNGNNTnBjZmM8czxCZDcxPXdiPD1NMkdKPUQ1NWdcUkZrdXR2JyknY3dqaFZgd3Ngdyc%2FcXdwYCknZ2RmbmJ3anBrYUZqaWp3Jz8nJmNjY2NjYycpJ2lkfGpwcVF8dWAnPydocGlxbFpscWBoJ3gl
+
+browser use - Google 搜索
+https://www.google.com/search?q=browser+use+&sca_esv=e6805f5d8d7b2bd8&biw=1440&bih=731&sxsrf=AKL5yDjSbN9FrbHvQNBbGJmjO1560y4XdQ%3A1795702627043&ei=Yz8Ia_L4AfWt0PEPj_POsA0&uact=5&oq=browser+use+&gs_lp=Egxnd3Mtd2l6LXNlcnAiDGJyb3dzZXIgdXNlIDIEECMYJzIIEAAYgAQYogQyBRAAGO8FMgUQABjvBTIFEAAY7wUyBRAAGO8FSIMmUKQOWMYgcAF4AJABAJgBjwWgAbIVqgEJMi01LjEuMC4yuAEDyAEA-AEBmAIDoAKoBZgDAIgGAZIHAzItM6AH7xCyBwMyLTO4B6gFwgcDMC4zyAcGgAgB&sclient=gws-wiz-serp
+
+opencomputer.dev
+https://opencomputer.dev/blog/opencomputer-open-source-devin-alternative/
+
+boxes.dev: Run Claude Code and Codex in the cloud
+https://boxes.dev/#pricing
+
+boat vs other providers | boat
+https://boat.dev/compare
+
+www.daytona.io
+https://www.daytona.io/docs/
+
+tannal.github.io
+https://tannal.github.io/%E4%BD%A0%E5%A5%BD%E4%B8%8D%E5%A5%BD.html
+
+tonedeck.lenscript.cn
+https://tonedeck.lenscript.cn/
+
+Gemini4 黑五新用户直接冲，谈谈体感 - Develop - LINUX DO
+https://linux.do/t/topic/3253172/5
+
+Agent最佳实践MCP进展
+https://chatgpt.com/c/6b0803bf-ef74-83e8-a2f7-97e1892b55ad
+
+电影频道-惊险、浪漫、经典尽在眼前-爱壹帆
+https://www.iyf.tv/movie
+
+也是赶在黑五开始前定上了土区谷歌pro，给没刷出来的佬一个参考 - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3246568
+
+www.hemayt.com
+https://www.hemayt.com/play/258601-1-1.html
+
+web.fscloud.cc
+https://web.fscloud.cc/#/dashboard
+
+谷歌Gemini AI 2026黑五，兄弟们坑都替你们踩好了！ - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3234524/7
+
+aws.amazon.com
+https://aws.amazon.com/cn/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/
+
+谷歌这啥效率啊，colab现在根本抢不到卡 - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3245207/17
+
+aman.ai
+https://aman.ai/primers/harness-engineering/
+
+arpitbhayani.me
+https://arpitbhayani.me/projects/
+
+Gemini AI Pro 黑五优惠时间点、各区折扣价格汇总 - 前沿快讯 - LINUX DO
+https://linux.do/t/topic/3256027/61
+
+搜索：三块广告牌-爱壹帆
+https://www.iyf.tv/search/%E4%B8%89%E5%9D%97%E5%B9%BF%E5%91%8A%E7%89%8C
+
+www.wired.com
+https://www.wired.com/2000/04/joy-2/
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+servo/components/script_bindings/codegen/Bindings.conf at e38311788663f6cf0bb051d30ebd865beb6752a5 · tannal/servo
+https://github.com/tannal/servo/blob/e38311788663/components/script_bindings/codegen/Bindings.conf#L1752-L1754
+
+Ray Kurzweil - Google 搜索
+https://www.google.com/search?q=Ray+Kurzweil&oq=Ray+Kurzweil&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBjI0ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8
+
+Ray Kurzweil - Google 搜索
+https://www.google.com/search?q=Ray+Kurzweil&oq=Ray+Kurzweil&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg70gEHMTI1ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8
+
+firefox/dom/workers/WorkerPrivate.cpp at main · mozilla-firefox/firefox
+https://github.com/mozilla-firefox/firefox/blob/main/dom/workers/WorkerPrivate.cpp#L4426
+
+zed.dev
+https://zed.dev/native_app_signin_succeeded
+
+tannal/servo at resource-lifecycle-manager
+https://github.com/tannal/servo/tree/resource-lifecycle-manager
+
+Connection with Zed Industries
+https://github.com/settings/connections/applications/Iv1.7e72654f487b56be
+
+Installed GitHub Apps
+https://github.com/settings/installations
+
+Confirm access
+https://github.com/settings/personal-access-tokens/23124927
+
+设置
+https://chatgpt.com/settings/usage?tab=overview
+
+Try: Linux build only · tannal/servo@6bf872d
+https://github.com/tannal/servo/actions/runs/46209678089
+
+stuart russell - Google 搜索
+https://www.google.com/search?q=stuart+russell&sca_esv=db3ce2c0975610a7&sxsrf=AKL5yDg5rzAif9ydnZaZnEsSKxNpFQhOqw%3A1795919035351&ei=u4wLa7jqFMSt0PEPndj7sAM&biw=1440&bih=731&oq=&gs_lp=Egxnd3Mtd2l6LXNlcnAiACoHCAAY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJzIHECMY6gIYJ0irLlCVA1iVA3ACeAGQAQCYAQCgAQCqAQC4AQHIAQD4AQGYAgKgAg-oAgrCAgoQABhHGNYEGLADmAMI8QVsMsSBJCnJVYgGAZAGCpIHATKgBwCyBwC4BwDCBwMyLTLIBwuACAE&sclient=gws-wiz-serp
+
+Comparing servo:main...tannal:fix-audio-context-document-teardown · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fix-audio-context-document-teardown?expand=1
+
+Comparing e38311788663...fix-audio-context-document-teardown · tannal/servo
+https://github.com/tannal/servo/compare/e38311788663...fix-audio-context-document-teardown
+
+www.coros.com
+https://www.coros.com/careers
+
+从入门到精通指南 - 飞书云文档
+https://langcore.feishu.cn/wiki/BncewONrriDZZIkyI1ycSQHzn1d
+
+轻系统 - 飞书云文档
+https://langcore.feishu.cn/wiki/X2gkwaus5ij9bukUYXVcYljDnIe
+
+kitty.fo
+https://kitty.fo/register
+
+hackmd.io
+https://hackmd.io/@sysprog/SJnC2P2uzg
+
+hackmd.io
+https://hackmd.io/@sysprog/rJpxe35szx
+
+2026-10-13 課程 - HackMD
+https://hackmd.io/@sysprog/rJpxe35szx
+
+substack.com
+https://substack.com/@sagiri/p-170340998
+
+davidbessis.substack.com
+https://davidbessis.substack.com/p/beyond-the-theorem-economy
+
+github.com/tannal/NENU-Thesis-Typst/blob/final-build/build/chapter4-review.pdf
+https://github.com/tannal/NENU-Thesis-Typst/blob/final-build/build/chapter4-review.pdf
+
+sagiri-lab.web.app
+https://sagiri-lab.web.app/
+
+microsoft/playwright-cli: CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots.
+https://github.com/microsoft/playwright-cli
+
+castle.io
+https://castle.io/pricing
+
+github.com/tannal/NENU-Thesis-Typst/blob/final-build/build/chapter4-review.pdf
+https://github.com/tannal/NENU-Thesis-Typst/blob/final-build/build/chapter4-review.pdf
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/Downloads/chapter4-review.pdf
+
+Cloud Runners — Delta Docs
+https://delta.dev/docs/agents/cloud-runners
+
+Anthropic, PBC Class A Common Stock (ANT) Stock Price, Quote, News & History | Nasdaq
+https://www.nasdaq.com/market-activity/stocks/ant
+
+boat.dev
+https://boat.dev/dashboard?tab=sandboxes
+
+boat.dev
+https://boat.dev/dashboard/?desktop=1&theme=light&sandboxId=bx_944d52ju#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D346020773%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3D2919255eef7aa2fb944303d6bad6b5e62f5c58718eb0f35cad32567612e68a6e
+
+NENU-Thesis-Typst/template/chapter4.typ at 9452d2e3413ab0292093ae5590fef0e9e4be4974 · tannal/NENU-Thesis-Typst
+https://github.com/tannal/NENU-Thesis-Typst/blob/9452d2e/template/chapter4.typ
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+week7.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/reports/week7.pdf
+
+Comparing servo:main...tannal:fix-audio-context-document-teardown · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fix-audio-context-document-teardown
+
+Comparing servo:main...tannal:fix-audio-context-document-teardown · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fix-audio-context-document-teardown
+
+中芯国际（天津）刻蚀EE排班与薪资精准测算系统
+file:///C:/Users/tannal/Downloads/ee.html
+
+tannal/NENU-Thesis-Typst at review/12-23-diagrams-sync
+https://github.com/tannal/NENU-Thesis-Typst/tree/review/12-23-diagrams-sync
+
+Computer tab missing in Devin Cloud sessions (macOS VM) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjgztTzwptJKcFdKVLjgMfrCQb
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+跨境独立站建站平台与电商解决方案 ｜店匠 Shoplazza
+https://www.shoplazza.cn/
+
+HC2026-K: Compute in Motion: Challenges of Autonomous Driving - YouTube
+https://www.youtube.com/watch?v=3X6NN1csAF4
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Comparing fix-audio-context-document-teardown...document-leak-followups · tannal/servo
+https://github.com/tannal/servo/compare/fix-audio-context-document-teardown...document-leak-followups
+
+servo/servo: Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+https://github.com/servo/servo
+
+DeepSeek 招聘
+https://talent.deepseek.com/
+
+DeepSeek招聘
+https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/2eb2e75d-29f3-47b5-bb10-39f12547d398
+
+DeepSeek招聘
+https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/c7076ca9-558c-4ec3-804b-f21bdfc6135c
+
+DeepSeek招聘
+https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/c7076ca9-558c-4ec3-804b-f21bdfc6135c
+
+midi site:linux.do - Google 搜索
+https://www.google.com/search?q=midi+site%3Alinux.do&oq=midi+site%3Alinux.do&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDY4NTFqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+
+Basic Pitch: An open source MIDI converter from Spotify - Demo
+https://basicpitch.spotify.com/
+
+jayge.netlify.app
+https://jayge.netlify.app/
+
+PianoToMIDI - Google 搜索
+https://www.google.com/search?q=PianoToMIDI&sca_esv=cad97c473e8ad7a3&sxsrf=AKL5yDhEhv9nApMGlLCnBHxTVycz88Jj6A%3A1796194488329&ei=uMAPa_rZE-fxkPIP65CDmQw&biw=1440&bih=731&uact=5&oq=PianoToMIDI&gs_lp=Egxnd3Mtd2l6LXNlcnAiC1BpYW5vVG9NSURJMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADSNYFUABYAHABeAGQAQCYAQCgAQCqAQC4AQPIAQD4AQKYAgGgAgWYAwDiAwUSATEgQIgGAZAGCpIHATGgBwCyBwC4BwDCBwMyLTHIBwSACAE&sclient=gws-wiz-serp
+
+2107.01969
+https://arxiv.org/pdf/2107.01969
+
+Pieter Abbeel - YouTube
+https://www.youtube.com/@PieterAbbeel/videos
+
+fonzi.ai
+https://fonzi.ai/motion/mirendil-com
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+DeepSeek 招聘
+https://talent.deepseek.com/
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+https://github.com/zed-industries/gpui
+
+www.reddit.com
+https://www.reddit.com/r/singularity/comments/1xgcvkn/mirendil_announces_fern_v01_their_first_model/
+
+x.com
+https://x.com/bneyshabur
+
+zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+https://github.com/zed-industries/gpui
+
+pbs.twimg.com
+https://pbs.twimg.com/media/HYgTg3PawAA2q4I?format=jpg&name=medium
+
+translate.google.com
+https://translate.google.com/
+
+林俊傑 JJ Lin / 孫燕姿 Sun Yanzi - 《逆光》Against The Light - JJ20 FINAL LAP 北京現場版 Live in Beijing - YouTube
+https://www.youtube.com/watch?v=JwyY1bizbSQ
+
+职位空缺 | MediaTek Careers
+https://careers.mediatek.com/zh-cn/jobs?workExperiences=0002,0011&locations=0000009294
+
+careers.mediatek.com
+https://careers.mediatek.com/zh-cn/jobs/MSZ120251013000?workExperiences=0002%2C0011&locations=0000009294
+
+你的临时 ChatGPT 登录代码 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhKVWrljsHTwGsgBhzdcFmLSG
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Sand.ai - Advance AI to benefit everyone
+https://sand.ai/
+
+About Us · Sand.ai
+https://sand.ai/about-us/
+
+Research · Sand.ai
+https://sand.ai/research
+
+platform.sand.ai
+https://platform.sand.ai/app/login/?returnTo=%2Fapp%2Fplayground%2F
+
+aistudio.google.com
+https://aistudio.google.com/models/veo-3
+
+www.1point3acres.com
+https://www.1point3acres.com/home/thread/1190766
+
+iss.oden.utexas.edu
+https://iss.oden.utexas.edu/
+
+zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+https://github.com/zed-industries/gpui
+
+Flexport — Unicorn company profile | Dealroom
+https://dealroom.co/companies/flexport
+
+ip.net.coffee
+https://ip.net.coffee/
+
+www.yuezhang.net
+https://www.yuezhang.net/index.php?r=jobs&q=%E4%BA%9A%E9%A9%AC%E9%80%8A&page=2
+
+社会招聘
+https://70mai.zhiye.com/social/jobs
+
+70mai.zhiye.com
+https://70mai.zhiye.com/campus/jobs
+
+七十迈
+https://70mai.zhiye.com/campus/detail?jobAdId=11cc2ae2-a6e6-4bb8-a3dc-e0a5853d92cf
+
+ICP/IP地址/域名信息备案管理系统
+https://beian.miit.gov.cn/
+
+neurips.cc
+https://neurips.cc/Conferences/2020%C2%A0
+
+ChatGPT
+https://chatgpt.com/
+
+claude 风控 kyc site:linux.do - Google 搜索
+https://www.google.com/search?q=claude+%E9%A3%8E%E6%8E%A7+kyc+site%3Alinux.do&oq=claude+%E9%A3%8E%E6%8E%A7+kyc+site%3Alinux.do&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDk5MTBqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+
+tt-cloud-console-production-2191fdce7fac6ebc.s3.us-east-2.amazonaws.com
+https://tt-cloud-console-production-2191fdce7fac6ebc.s3.us-east-2.amazonaws.com/videos/c4a527c0-e9c6-480c-b745-b9b32c87119d.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Checksum-Mode=ENABLED&X-Amz-Credential=ASIA57J2EHUARFFLYAGL%2F20261205%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261205T003828Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEL3%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMiJIMEYCIQD0pEvxhkS0ljz0THvG3Qic1RkCzLMTQ9Vssgb6%2Fh%2F8FQIhAIeHD1odql0nJvXZwscQ4SD7Vowe%2FJRz9Za%2FeYPmNrB3KtsFCIf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQARoMOTYwNTgzOTc0MTQ1IgyNz9FctRghUE7M9WIqrwWtXuFjtmXo2x01ajNIc17V48MIMp601rLTro8Sr9IkTX98x%2BdBCcApVuktcjhMnBQNNh%2F8vwAXt%2F0eh9s6bxINu4JH3c2Ln1qeXQoTO5jXztOF14dHDePRmNp%2Fiu9uyTQ9801ZWxUb06A%2FQOEPwkIaGhMZ4LxIxTmZGZIKUGs8e8vwcUzIZHauBpv85xaxyqkw7B%2BBlSCZ5ZcvMBy2XsqJ55ZXepmCSOO71z30G8fCFoKSpQytSV9BEpOXbGQAmk06MotjpqHPcqV59DkexP%2BKFUE7F%2FdUwf5%2ByAVcT2kFt6%2BSG%2BtdXbKtejjnlnFV52zHHHzs0xKv302JGNnZPAcHx5G7nGKiRlJ5T7my3FIqRTv6BqzOT4oe1yvxOUxNFJH9suYqhxnkFZEDG1xPnWT3I5Vp5REtqRpViqYXnymzul9pcwBmmKGfdnECB7488ZPJYZo4mXO7hhGmx14HNMdxC2EwpK8l6f5h2pjz9JY8Tv1B3h3nIHX17wuQuxLji%2FxyVsrXkHcMLTQFhXxmbqFDbM3RoI5eSNsdqySAiiiDz%2BHgcJbKBXwC0DYU%2BPB%2BijmSZZe13r4Z6e7u4mTBG%2FIEIeGZ%2BkQl9FPO61op9VORipEbGiYalSlUfIJLri9VEfz%2FEODsA4tE7FYKHKOWwHI%2BB82UbQfd7hjDb6UbUkDtptRk044GdYl2xwt2%2FLpCKl4%2B9Z143Gj6aP%2Bd9GbgQgc54NFph8z3XlTHmncomrHJfyPWzLHxBEwsHJp%2BTQDGPl0XSKhLe%2BrPSRK9VAGFz47QZZs5527Mo6B%2BFlXGtdqIj2H9nrXMdWohnC2OizdvKwVFOWk5DOymtvEYR4znWMn6h94rRJeuUm%2B6SQsIfLd5grWpO4uDwsPA28Fqv7MA%2FRJmD0I45NiQ26QXJH5Ffcgw893M2AY6jwFa%2FsMdQ468G6ix%2BZGQluXy9xZyoxBBoJQxysiCPIZsMyyn8qq31jyGVGX3FU3t8zFVsWvFuCQ54aoBhkRdSZiD7bz4y9Zm5W759tWSh3zkQ4JsDjQQ3o0eMBl7mqvHSvFk1vcdZqNIcFU0H2GTK4qFYJfOYSDAZsWp9jl%2Ba2bALRG06rnxp0KG9Xs9YdLzqg%3D%3D&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=c602a95d70f7574486ce7eab1f8aef4786b65ffd7175c04ff705224f391eba25
+
+www.mihoyo.com
+https://www.mihoyo.com/en/?page=join
+
+jobs.mihoyo.com
+https://jobs.mihoyo.com/#/position?jobName=&competencyTypes%5B0%5D=1
+
+irislab.stanford.edu
+https://irislab.stanford.edu/
+
+dragoncode.codes
+https://dragoncode.codes/keys
+
+dragoncode.codes
+https://dragoncode.codes/login
+
+www.siliconflow.com
+https://www.siliconflow.com/models/audio
+
+豆包模型能力 - Google 搜索
+https://www.google.com/search?q=%E8%B1%86%E5%8C%85%E6%A8%A1%E5%9E%8B%E8%83%BD%E5%8A%9B&oq=%E8%B1%86%E5%8C%85+%E6%A8%A1%E5%9E%8B&gs_lcrp=EgZjaHJvbWUqCQgEEAAYDBiABDIGCAAQRRg5MgkIARAAGAwYgAQyCQgCEAAYDBiABDIJCAMQABgMGIAEMgkIBBAAGAwYgAQyCQgFEAAYDBiABDIJCAYQABgMGIAEMgkIBxAAGAwYgAQyCQgIEAAYDBiABDIJCAkQABgMGIAE0gEIOTI0MWowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
+
+www.volcengine.com
+https://www.volcengine.com/product/doubao
+
+v3b.fal.media
+https://v3b.fal.media/files/b/0ab52bf7/rUrTbkQxusdtjgobbF5yk_minimax-h3.mp4
+
+Physics doesn't explain the universe. Computation does | Stephen Wolfram - YouTube
+https://www.youtube.com/watch?v=-2Iph3gm4kI
+
+收件箱 (4) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+YouTube长尾视频与创作者检索 - Google Gemini
+https://gemini.google.com/app/fd8a3ef582286f30
+
+Google 文档
+https://docs.google.com/document/u/0/
+
+未命名电子表格 - Google 表格
+https://docs.google.com/spreadsheets/d/1S84J02_vrZBAP9zSFWlT7NmDkvlLCtADhhoUIAP3_hc/edit?gid=658762480#gid=658762480
+
+广东公共就业服务云平台_百度搜索
+https://www.baidu.com/s?ie=utf-8&f=3&rsv_bp=1&rsv_idx=1&tn=baidu&wd=%E5%B9%BF%E4%B8%9C%E5%85%AC%E5%85%B1%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%BA%91%E5%B9%B3%E5%8F%B0&fenlei=256&rsv_pq=0xb77a5b51009f49fa&rsv_t=f700pKoBEgBwQ7%2BNujySn5A5PKo6tcoVpD5ZQUsOLabkiC0eS1IDJrliVONN&rqlang=en&rsv_enter=1&rsv_dl=ts_0&rsv_sug3=49&rsv_sug1=59&rsv_sug7=101&rsv_btype=i&prefixsug=%25E5%25B9%25BF%25E4%25B8%259C%25E5%2585%25AC%25E5%2585%25B1%25E5%25B0%25B1%25E4%25B8%259A%25E6%259C%258D%25E5%258A%25A1%25E4%25BA%2591&rsp=0&inputT=20413&rsv_sug4=20413
+
+广东公共就业服务云平台_百度搜索
+https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&rsv_idx=1&tn=baidu&wd=%E5%B9%BF%E4%B8%9C%E5%85%AC%E5%85%B1%E5%B0%B1%E4%B8%9A%E6%9C%8D%E5%8A%A1%E4%BA%91%E5%B9%B3%E5%8F%B0&fenlei=256&rsv_pq=0x950e2cb5002e9774&rsv_t=e3f16mt5Qs4nd2CsgGeuNMhXoHuul2CTlAJSvaABsWnrbC9JcPyS1BpXBIPS&rqlang=en&rsv_enter=1&rsv_dl=ib&rsv_sug3=28&rsv_sug1=23&rsv_sug7=100&sug=%25E5%25B9%25BF%25E4%25B8%259C%25E5%2585%25AC%25E5%2585%25B1%25E5%25B0%25B1%25E4%25B8%259A%25E6%259C%258D%25E5%258A%25A1%25E4%25BA%2591%25E5%25B9%25B3%25E5%258F%25B0&rsv_n=1
+
+广东省人社厅网上服务平台
+https://ggfw.hrss.gd.gov.cn/yamface/face.html?ticket=b3d152a3-561b-4a5d-a400-03bba6ff6d73#/loginHistory
+
+查询服务
+https://ggfw.hrss.gd.gov.cn:8443/gdggfw/search
+
+广东公共就业服务云平台
+https://ggfw.hrss.gd.gov.cn:8443/employment/internet/portal/#/matterHandling/person?url=/subsidize/internet/main/%23/jycyzcxbthbzgl/ycxcyzz/cksq?bzzkdm=BT_YCXCYZZ%26aab301=440000000000%26loginSource=integrationEmploymentPortal&fromPath=/matterHandling&fromMenu=%E4%B8%AA%E4%BA%BA%E5%8A%9E%E4%BA%8B&toMenu=%E4%B8%80%E6%AC%A1%E6%80%A7%E5%88%9B%E4%B8%9A%E8%B5%84%E5%8A%A9&matterType=person&type=1
+
+查询服务
+https://ggfw.hrss.gd.gov.cn:8443/gdggfw/search
+
+gh install curl - Google 搜索
+https://www.google.com/search?q=gh+install+curl&sca_esv=c1b3b88c5380dd49&sxsrf=AKL5yDgRFAYmNnEofTd_HWnmAAwSTA5OrQ%3A1796564351658&udm=50&fbs=ACAhTvyLl1FT72rIIRCGeP12ubyAL2ucxdsb3DJlUecxz35-9VOCIxd0Q8mQoMj1ix_x_ljHVjCQtvDhWWHQWb9Kc67HuhlYUySUdplAJOD44RbaBQ3s2_8f-VlJfjr_vSYpYU9qVK25dRsrC1PwVDzvfND6zwvuIt28voAI-u64r2cGYXcqnNLAwkqOoC2euvZSZOzwANyIWMHYLO27iZD7HDFiYIUeCw&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwicj_zf876YAxWANzQIHXiRKVYQ2J8OegQIERAD&biw=1440&bih=731&dpr=2&mstk=AUtExfD5fpgosZNA1nQwG-tz_9R3LHurFmrVo_vs2nycgtE9qVGKyi1kOVO0FwWPF4XBvOjkzlbjgAybU_jSDzTqDWMrh9-xOjRo0XoHjQOCEVhSH5NGXHqY7cHubpgPDQx99NZaZFt0CsRznjbmtHVvYSVFC2wUuI66zm5Fz-9ODqfa468bIdJ6q00kudz0-c0_qaXUUXkFQb7HiScjHyDuEuohRjv5W4wZXepXFynnTzZn1-E965-QmdX9tBa1MKiXMjrEx6_BL59ufnYYfACYCafSG9EXQzwyKIe9cwFwtwrgYShvdvrCcCIo3TLti6nvXe0pTyBqcJOYfA&csuir=1&mtid=iGUVa6bkFLf20PEP8YrGwAI
+
+Device Activation
+https://github.com/login/device/success
+
+广东 省 就业 创业 补贴 申请 办理 指导 清单 2026 年 修订 版 - Google 搜索
+https://www.google.com/search?q=%E5%B9%BF%E4%B8%9C+%E7%9C%81+%E5%B0%B1%E4%B8%9A+%E5%88%9B%E4%B8%9A+%E8%A1%A5%E8%B4%B4+%E7%94%B3%E8%AF%B7+%E5%8A%9E%E7%90%86+%E6%8C%87%E5%AF%BC+%E6%B8%85%E5%8D%95+2026+%E5%B9%B4+%E4%BF%AE%E8%AE%A2+%E7%89%88&oq=%E5%B9%BF%E4%B8%9C+%E7%9C%81+%E5%B0%B1%E4%B8%9A+%E5%88%9B%E4%B8%9A+%E8%A1%A5%E8%B4%B4+%E7%94%B3%E8%AF%B7+%E5%8A%9E%E7%90%86+%E6%8C%87%E5%AF%BC+%E6%B8%85%E5%8D%95+2026+%E5%B9%B4+%E4%BF%AE%E8%AE%A2+%E7%89%88&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIHCAIQABjvBTIHCAMQABjvBTIHCAQQABjvBTIHCAUQABjvBdIBCTUxNjYzajBqNKgCALACAA&sourceid=chrome&ie=UTF-8
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+中山大学社会信用代码 - Google 搜索
+https://www.google.com/search?q=%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%A4%BE%E4%BC%9A%E4%BF%A1%E7%94%A8%E4%BB%A3%E7%A0%81&oq=%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%A4%BE%E4%BC%9A%E4%BF%A1%E7%94%A8%E4%BB%A3%E7%A0%81&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIHCAIQABjvBTIKCAMQABiABBiiBDIHCAQQABjvBTIHCAUQABjvBdIBCTEwOTAwajBqN6gCALACAA&sourceid=chrome&ie=UTF-8
+
+On Ilya Sutskever's "A Theory of Unsupervised Learning" — LessWrong - Google 搜索
+https://www.google.com/search?q=On+Ilya+Sutskever%27s+%22A+Theory+of+Unsupervised+Learning%22+%E2%80%94+LessWrong&oq=On+Ilya+Sutskever%27s++%22A+Theory+of+Unsupervised+Learning%22+%E2%80%94+LessWrong&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzMwMGowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
+
+On Ilya Sutskever's "A Theory of Unsupervised Learning" — LessWrong
+https://www.lesswrong.com/posts/KqgujtM3vSAfZE2dR/on-ilya-sutskever-s-a-theory-of-unsupervised-learning
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+xilem/ARCHITECTURE.md at main · linebender/xilem
+https://github.com/linebender/xilem/blob/main/ARCHITECTURE.md
+
+IRIS Research Group
+https://irislab.stanford.edu/
+
+thesis: sync abstracts/ch1-2/ch5 with ch3-4, redraw 12 minimalist B&W… · tannal/NENU-Thesis-Typst@d8fac5a
+https://github.com/tannal/NENU-Thesis-Typst/commit/d8fac5ac4f9d460443fd36e32dc4f8b16489d771
+
+Stitch - Projects
+https://stitch.google.com/projects/3836598525478342500
+
+Stitch - Projects
+https://stitch.google.com/projects/72521077337892551
+
+Untitled | Google AI Studio
+https://aistudio.google.com/apps/483882a0-34f0-4e3d-9738-8de1a2a9c105?showAssistant=true&showPreview=true
+
+week8.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/reports/week8.pdf
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+boat dashboard
+https://boat.dev/dashboard/?desktop=1&sandboxId=bx_944d52ju&theme=light#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D3018611621%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3D2d1e23eedb2f9797dd55be5c8ce2761395dce79574bb35d2bb9a475659b6678a
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+Panic: VERIFICATION FAILED: staleness != KnownLayoutStaleness::LayoutOutOfDate · Issue #17304 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17304
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+收件箱 (2) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+宏观十年个人半生 - DeepSeek
+https://chat.deepseek.com/
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+2026 年「資訊科技產業專案設計」課程 - HackMD
+https://hackmd.io/@sysprog/info2026/https%3A%2F%2Fhackmd.io%2F%40sysprog%2FSJnC2P2uzg
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+基于大语言模型的ABC音乐生成
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/template/thesis.pdf
+
+AI Model APIs & AI Inference for Generative Media | fal — fal, Creative infrastructure for Generative Media
+https://fal.ai/
+
+Google Gemini
+https://gemini.google.com/app/9bcffb364a3594f1
+
+boat dashboard
+https://boat.dev/dashboard/?desktop=1&sandboxId=bx_944d52ju&theme=light#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D2383238201%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3Db5a5177cdacd4cbb83da9d5acc6ea8f98f96f6aa848e8cce148a28289518d0bf
+
+堂姑关系解析 - DeepSeek
+https://chat.deepseek.com/
+
+(5) 有没有适合充值Claude的虚拟卡？ - 搞七捻三 - LINUX DO
+https://linux.do/t/topic/3266176/20
+
+boat dashboard
+https://boat.dev/dashboard/?desktop=1&sandboxId=bx_944d52ju&theme=light#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D2383238201%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3De1652ef4c3c038d2b79d933464c543c6d54421d46876096fb94ac06e267ba1a1
+
+google pay 开通claude pro 看看什么时候封。 - Develop - LINUX DO
+https://linux.do/t/topic/3188831
+
+Re: [LadybirdBrowser/ladybird] Panic: VERIFICATION FAILED: staleness != KnownLayoutStaleness::LayoutOutOfDate (Issue #17304) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhKcJSlkzxHPRKbtmmkMldZTk
+
+LibWeb: Fix the ChatGPT reply hang and an insertHTML crash by sideshowbarker · Pull Request #17475 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/pull/17475
+
+boat dashboard
+https://boat.dev/dashboard/?desktop=1&sandboxId=bx_944d52ju&theme=light#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D1820375193%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3De35a1edf88e95355331213524677e702ff775fe4ba9bede96d7dfd0ea997c48c
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+boat dashboard
+https://boat.dev/dashboard/?desktop=1&sandboxId=bx_944d52ju&theme=light#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D1820375193%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3D66754929a9caa63755a83e416b5e554cfeac14ee2383fa19fc1ccfe6e47d1890
+
+Re: [LadybirdBrowser/ladybird] Panic: VERIFICATION FAILED: staleness != KnownLayoutStaleness::LayoutOutOfDate (Issue #17304) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhKcJSlkzxHPRKbtmmkMldZTk
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+Re: [LadybirdBrowser/ladybird] Panic: VERIFICATION FAILED: staleness != KnownLayoutStaleness::LayoutOutOfDate (Issue #17304) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhKcJSlkzxHPRKbtmmkMldZTk
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+Re: [LadybirdBrowser/ladybird] Panic: VERIFICATION FAILED: staleness != KnownLayoutStaleness::LayoutOutOfDate (Issue #17304) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhKcJSlkzxHPRKbtmmkMldZTk
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+ChatGPT
+https://chatgpt.com/
+
+收件箱 (3) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+FSCloud
+https://web.fscloud.cc/#/dashboard
+
+Comparing servo:main...tannal:mathml-core · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:mathml-core
+
+tannal/servo at mathml-wasm-layout
+https://github.com/tannal/servo/tree/mathml-wasm-layout
+
+week8.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/reports/week8.pdf
+
+week8.pdf
+file:///C:/Users/tannal/tannalwork/projects/NENU-Thesis-Typst/reports/week8.pdf
+
+Google
+https://www.google.com/
+
+Comparing servo:main...tannal:mathml-wasm-core · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:mathml-wasm-core
+
+Editing servo-fuzzing/README.md at main · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/edit/main/README.md
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+tannal/NENU-Thesis-Typst at review/12-23-diagrams-sync
+https://github.com/tannal/NENU-Thesis-Typst/tree/review/12-23-diagrams-sync
+
+蔡依林 Jolin Tsai《說愛你》(feat.G.E.M.鄧紫棋) Official Live Music Video - YouTube
+https://www.youtube.com/watch?v=Aq6KNRyvm-Y
+
+Greeting — DeepSeek Harness
+http://127.0.0.1:3000/
+
+Greeting — DeepSeek Harness
+http://127.0.0.1:3000/
+
+DeepSeek 开放平台
+https://platform.deepseek.com/api_keys
+
+Greeting — DeepSeek Harness
+http://127.0.0.1:3000/
+
+服务器 - 轻量云 - 控制台
+https://console.cloud.tencent.com/lighthouse/instance/detail?searchParams=rid%3D4&rid=4&id=lhins-6wrveixa&tab=firewall
+
+Antigravity — Mission Control
+http://127.0.0.1:3000/
+
+Antigravity — Mission Control
+http://127.0.0.1:3000/
+
+Antigravity — Mission Control
+http://127.0.0.1:3000/
+
+Your Boson Workspace verification code - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhSqpcfklcrWWvgZgpNDkgFlc
+
+googlecolab/google-colab-cli: A CLI for interacting with Google Colab runtimes
+https://github.com/googlecolab/google-colab-cli
+
+cyscjl/agy-colab-panel: Google Colab compute monitor, balance viewer, keep-alive, and auto-queue plugin for Antigravity
+https://github.com/cyscjl/agy-colab-panel
+
+Comparing servo:main...tannal:fix-placeholder-text-selection · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fix-placeholder-text-selection?expand=1
+
+script: Ensure selections in `<input>` placeholders are always collapsed by mrobinson · Pull Request #50470 · servo/servo
+https://github.com/servo/servo/pull/50470/changes
+
+(3) #23 - Distributed Databases Pt. 1 (CMU Intro to Database Systems) - YouTube
+https://www.youtube.com/watch?v=IFLQBWY6dlE&t=316s
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+github.com
+https://github.com/gpui/
+
+Issues · servo/servo
+https://github.com/servo/servo/issues?q=is%3Aissue+state%3Aopen+label%3AI-memory-leak
+
+boat dashboard
+https://boat.dev/dashboard/?tab=agents
+
+All workflows
+https://github.com/tannal/servo/actions
+
+Retry: linux-wpt for fix-49528-sendbeacon-blob-slice (95f54063db93ff… · tannal/servo@f15d46c
+https://github.com/tannal/servo/actions/runs/48466897009
+
+Panic when using SendBeacon with blob slice · Issue #49528 · servo/servo
+https://github.com/servo/servo/issues/49528
+
+FreeDom: Engineering a State-of-the-Art DOM Fuzzer
+https://gts3.org/assets/papers/2020/xu:freedom.pdf
+
+sslab-gatech/freedom: A DOM fuzzer
+https://github.com/sslab-gatech/freedom
+
+Idle workers never give back the memory they used · Issue #3 · mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks/issues/3
+
+Retry: linux-wpt for fix-49528-sendbeacon-blob-slice (95f54063db93ff… · tannal/servo@f15d46c
+https://github.com/tannal/servo/actions/runs/48466897009/job/148891480831
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+Comparing servo:main...tannal:fix-49528-sendbeacon-blob-slice · servo/servo
+https://github.com/servo/servo/compare/main...tannal:servo:fix-49528-sendbeacon-blob-slice
+
+Issues · servo/servo
+https://github.com/servo/servo/issues
+
+Personal Space | Vairi
+https://vairi.app/personal-space
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh
+
+tooluse-labs/perfetto-mcp-rs: Perfetto trace analysis via MCP — PerfettoSQL queries plus dedicated Chrome tools for scroll jank, page loads, and main-thread hotspots
+https://github.com/tooluse-labs/perfetto-mcp-rs
+
+tooluse-labs/perfetto-mcp-rs: Perfetto trace analysis via MCP — PerfettoSQL queries plus dedicated Chrome tools for scroll jank, page loads, and main-thread hotspots
+https://github.com/tooluse-labs/perfetto-mcp-rs
+
+perfetto-mcp-rs by tooluse-labs | Glama
+https://glama.ai/mcp/servers/tooluse-labs/perfetto-mcp-rs
+
+Perfetto UI
+https://ui.perfetto.dev/
+
+Re: [GHSaiMo/antigravity-mobile] 微信群二维码过期了 (Issue #152) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhSvQZBHHlmjMsKmCPBWvdzdJ
+
+加入 mgy 微信 / QQ 用户群 — Multigravity
+https://multigravity.app/wechat.html
+
+周杰伦 - 大麦搜索
+https://search.damai.cn/search.html?keyword=%E5%91%A8%E6%9D%B0%E4%BC%A6&spm=a2oeg.search_category.searchtxt.dsearchbtn
+
+大麦登录
+https://passport.damai.cn/login?ru=https%3A%2F%2Fm.damai.cn%2Fapp%2Fdmfe%2Fh5-ultron-buy%2Findex.html%3FexParams%3D%257B%2522damai%2522%253A%25221%2522%252C%2522channel%2522%253A%2522damai_app%2522%252C%2522umpChannel%2522%253A%252210002%2522%252C%2522atomSplit%2522%253A%25221%2522%252C%2522serviceVersion%2522%253A%25221.8.5%2522%252C%2522signKey%2522%253A%2522srn9Yi4Ov8vTHTkSyhOEQKmLuJFNrZl3OoLqqhCdJRC0ysnHx3ckvjrsvQpwx6%252FzEsrPbaNJXW%252Fl3J4PIUY0Cb8wUZR%252FrwuGMtZBwAqycljpnGpW5X5oI6IKCPXwOe9BHyDhQX5%252Bpfv4eAnUE7o%252BHNs9a4OfPS4qfEnI5GzhhnKq38XTC8KH9jrmAp2gK47doCsz%252Bn7E20N2zbsL3S6TEkwkW%252BftbqaWsPpLLuB12iDFZ9aiVw%253D%253D%2522%257D%26buyParam%3D1099397111271_1_6323939491829%26buyNow%3Dtrue%26privilegeActId%3D%26rtc%3D1
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+Releases · tannal/antigravity-dsh
+https://github.com/tannal/antigravity-dsh/releases
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh/tree/main
+
+DeepSeek 开放平台
+https://platform.deepseek.com/usage
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh
+
+DeepSeek 开放平台
+https://platform.deepseek.com/usage
+
+feat(android): persist relay connection across restarts · tannal/antigravity-dsh@9656cc3
+https://github.com/tannal/antigravity-dsh/actions/runs/48732118104/job/149803703291
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh
+
+ImranR98/Obtainium: Get Android app updates straight from the source.
+https://github.com/ImranR98/Obtainium
+
+boss-job-tools/job_search/apply.py at codex/direct-browser-websocket-and-docs · tannal/boss-job-tools
+https://github.com/tannal/boss-job-tools/blob/codex/direct-browser-websocket-and-docs/job_search/apply.py
+
+Google
+https://www.google.com/
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Codex Reset — Last Reset Tracker & Live Forecast
+https://codex-reset.com/
+
+Antigravity Reset — Quota Reset Tracker
+https://antigravityreset.com/
+
+Concierge | Vairi
+https://vairi.app/concierge?chat=b549d0a8-f46d-4858-af64-42e6e45980de
+
+Mori · 遇见同频的人
+https://mori-link.alikehorn32.chatgpt.site/
+
+Mori · 遇见同频的人
+https://mori-link.alikehorn32.chatgpt.site/
+
+Re: [GHSaiMo/antigravity-mobile] 微信群二维码过期了 (Issue #152) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhSvQZBHHlmjMsKmCPBWvdzdJ
+
+tannal (tannal)
+https://github.com/tannal
+
+IRIS Research Group
+https://irislab.stanford.edu/
+
+Concierge | Vairi
+https://vairi.app/concierge?chat=3a06e524-5f4c-48e7-b048-11d286aacb0a
+
+Idle workers never give back the memory they used · Issue #3 · mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks/issues/3
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+tannal/servo: The Servo Browser Engine
+https://github.com/tannal/servo
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Issues · tannal/servo
+https://github.com/tannal/servo/issues
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Idle workers never give back the memory they used · Issue #3 · mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks/issues/3
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks
+
+tannal/NENU-Thesis-Typst at review/12-23-diagrams-sync
+https://github.com/tannal/NENU-Thesis-Typst/tree/review/12-23-diagrams-sync
+
+igalia-cn.pdf
+file:///C:/Users/tannal/tannalwork/projects/antigravity-dsh/igalia-cn.pdf
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Servo TSC Meeting January 2027 · Issue #258 · servo/project
+https://github.com/servo/project/issues/258
+
+panic: internal error: entered unreachable code: Found hoisted box with missing or non-BoxFragment. (thread Script#1, at components/layout/display_list/stacking_context.rs:633) · Issue #20 · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues/20
+
+request.pdf
+file:///C:/Users/tannal/tannalwork/projects/antigravity-dsh/request.pdf
+
+request.pdf
+file:///C:/Users/tannal/tannalwork/projects/antigravity-dsh/request.pdf
+
+request.pdf
+file:///C:/Users/tannal/tannalwork/projects/antigravity-dsh/request.pdf
+
+Panic when using SendBeacon with blob slice · Issue #49528 · servo/servo
+https://github.com/servo/servo/issues/49528
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Daily Fuzzing, Sync & Bundle · tannal/servo-fuzzing@148335b
+https://github.com/tannal/servo-fuzzing/actions/runs/49126018875/job/151117838192
+
+tannal/boss-job-tools
+https://github.com/tannal/boss-job-tools
+
+Use direct Chrome CDP WebSocket for BOSS tool by tannal · Pull Request #1 · tannal/boss-job-tools
+https://github.com/tannal/boss-job-tools/pull/1
+
+Computer tab missing in Devin Cloud sessions (macOS VM) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjgztTzwptJKcFdKVLjgMfrCQb
+
+设置
+https://chatgpt.com/settings/connections
+
+Bringing macOS to Devin | Devin
+https://devin.ai/blog/devin-gets-a-mac
+
+303808 – Implement Sanitizer API
+https://bugs.webkit.org/show_bug.cgi?id=303808
+
+Daily Fuzzing, Sync & Bundle · tannal/servo-fuzzing@148335b
+https://github.com/tannal/servo-fuzzing/actions/runs/49335858350/job/151817387294
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Pull requests · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/pulls
+
+ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+tannal/antigravity-dsh: Open-source Antigravity (antigravity.google.com) built as a Cordis overlay distribution on top of @deepseek-ai/dsh
+https://github.com/tannal/antigravity-dsh
+
+Implement the Sanitizer API during HTML tree construction · tannal/WebKit@f980874
+https://github.com/tannal/WebKit/commit/f980874537168de21e20ea2173d60ac879997036#diff-335bcddbc90d330ba68d297d0d18e3515ea8dab7b36996165e0cfd153dff3795
+
+script: Add GlobalScope LifecycleNotifier and migrate AudioContext, O… · servo/servo@8e3fcc6
+https://github.com/servo/servo/commit/8e3fcc612561ba971e053a2cc17809c30a82c291#diff-7e53b9f6b738629ebbe84da28771ea768328664f76aeef110ea0a2e95b779fd7L32-R258
+
+gs.nenu.edu.cn
+https://gs.nenu.edu.cn/login?ticket=ST-22563-lGE93gab7x-ZrzLf-1NTMQDlgdoxxhb204
+
+预答辩申报 - 东北师范大学培养环节系统
+https://py.nenu.edu.cn/#/teachingAffair/trainingLinkDeclare/preDefensePaperDeclare
+
+tannal/NENU-Thesis-Typst at review/12-23-diagrams-sync
+https://github.com/tannal/NENU-Thesis-Typst/tree/review/12-23-diagrams-sync
+
+中国高等教育学生信息网（学信网）
+https://www.chsi.com.cn/
+
+查看个人信息_学信网
+https://account.chsi.com.cn/account/account!show.action
+
+学信档案
+https://my.chsi.com.cn/archive/gdjy/xj/show.action
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Antigravity — Mission Control
+http://localhost:3000/
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+谭盟(2024103289)研究生管理系统
+https://gs.nenu.edu.cn/index
+
+CNKI Overseas
+https://oversea.cnki.net/index/
+
+谭盟(2024103289)研究生管理系统
+https://gs.nenu.edu.cn/index
+
+预答辩申报 - 东北师范大学培养环节系统
+https://py.nenu.edu.cn/#/teachingAffair/trainingLinkDeclare/preDefensePaperDeclare
+
+谭盟(2024103289)研究生管理系统
+https://gs.nenu.edu.cn/index
+
+预答辩申报详情
+https://py.nenu.edu.cn/#/teachingAffair/preDefenseCheckDetail?id=20324&title=%E9%A2%84%E7%AD%94%E8%BE%A9%E7%94%B3%E6%8A%A5%E8%AF%A6%E6%83%85&activeMenu=%2FteachingAffair%2FtrainingLinkDeclare%2FpreDefensePaperDeclare
+
+在线报告
+https://report.weipu.com/online/PI1257534417974283061237
+
+谭盟-预答辩纸质稿_61216133723 - 原文对照报告
+https://report.weipu.com/report/PI1257534417974283061237/12109051/%E8%B0%AD%E7%9B%9F-%E9%A2%84%E7%AD%94%E8%BE%A9%E7%BA%B8%E8%B4%A8%E7%A8%BF_61216133723_AIGC%E5%8E%9F%E6%96%87%E5%AF%B9%E7%85%A7%E6%8A%A5%E5%91%8A.pdf
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+[AX] Add a11y roles for more MathML elements by tannal · Pull Request #73957 · WebKit/WebKit
+https://github.com/WebKit/WebKit/pull/73957
+
+YouTube
+https://www.youtube.com/
+
+panic: internal error: entered unreachable code: Unexpected FlexContext query during row flex intrinsic size calculation. (thread Script#1, at components/layout/flexbox/layout.rs:424) · Issue #45 · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues/45
+
+Komari
+https://1rshow.tech/
+
+GitHub
+https://github.com/
+
+收件箱 (2) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+[AX] Add a11y roles for more MathML elements by tannal · Pull Request #73957 · WebKit/WebKit
+https://github.com/WebKit/WebKit/pull/73957#issuecomment-7753416162
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+收件箱 (2) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+[AX] Add a11y roles for more MathML elements by tannal · Pull Request #73957 · WebKit/WebKit
+https://github.com/WebKit/WebKit/pull/73957
+
+Google Flow - 12月 19 - 09:06
+https://flow.google.com/project/0bd14ee4-4fc0-4108-af3f-22dea44e4d8a
+
+Runway | Intelligent tools for scaling content and teams.
+https://runway.com/
+
+Codespaces
+https://github.com/codespaces
+
+Concat/src/crates/concat/ui/app.slint at 08b59d72020972f5a4b31b2aa9c2ca268c5fdb25 · jub0t/Concat
+https://github.com/jub0t/Concat/blob/08b59d72020972f5a4b31b2aa9c2ca268c5fdb25/src/crates/concat/ui/app.slint#L212
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+codex reset - Google 搜索
+https://www.google.com/search?q=codex+reset&oq=codex+reset&gs_lcrp=EgZjaHJvbWUqCAgAEEUYJxg7MggIABBFGCcYOzIGCAEQIxgnMgkIAhAAGAwYgAQyBwgDEAAYgAQyCQgEEAAYDBiABDIJCAUQABgMGIAEMgYIBhBFGDwyBggHEEUYPNIBCDM2ODdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
+
+servo-wasm-zed/src/ui.rs at main · tannal/servo-wasm-zed
+https://github.com/tannal/servo-wasm-zed/blob/main/src/ui.rs
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Made-in-China.com - Manufacturers, Suppliers & Products in China
+https://www.made-in-china.com/
+
+EveryApp
+https://github.com/every-app
+
+Codex for Open Source | OpenAI
+https://openai.com/zh-Hans-CN/form/codex-for-oss/
+
+收件箱 (2) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+tannal/relay-zulip: Relay — a native Zulip desktop client built with Rust and GPUI
+https://github.com/tannal/relay-zulip
+
+google-labs-code/design.md: A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
+https://github.com/google-labs-code/design.md
+
+tannal/servo: The Servo Browser Engine
+https://github.com/tannal/servo
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851/changes
+
+Issues · servo/servo
+https://github.com/servo/servo/issues/
+
+Grants - FUTO
+https://futo.tech/grants
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851/changes
+
+Issues · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851
+
+tannal (tannal)
+https://github.com/tannal
+
+chrome devtools - Google 搜索
+https://www.google.com/search?q=chrome+devtools&oq=chrome+devtools&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIGCAEQIxgnMgcIAhAAGIAEMgcIAxAAGIAEMgcIBBAAGIAEMgcIBRAAGIAEMgcIBhAAGIAEMgYIBxBFGDzSAQgzODU2ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8
+
+browser-use/browser-use: Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+https://github.com/browser-use/browser-use
+
+fred-wang/servo-fuzzing: Helper scripts for Servo fuzzing
+https://github.com/fred-wang/servo-fuzzing
+
+antigravity-dsh/src/e2ee.mjs at main · tannal/antigravity-dsh
+https://github.com/tannal/antigravity-dsh/blob/main/src/e2ee.mjs
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+219.217.38.123 IP查询 - 评分/地理/ASN/运营商/风险检测 - Net.Coffee
+https://ip.net.coffee/ip/219.217.38.123
+
+boss-job-tools/job_search/apply.py at codex/direct-browser-websocket-and-docs · tannal/boss-job-tools
+https://github.com/tannal/boss-job-tools/blob/codex/direct-browser-websocket-and-docs/job_search/apply.py
+
+mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks
+
+Issues · servo/servo
+https://github.com/servo/servo/issues/
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+storytold/pdfcraft: PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
+https://github.com/storytold/pdfcraft/tree/main
+
+东北师范大学硕士学位论文预答辩 · 基于大语言模型的 ABC 音乐生成
+file:///C:/Users/tannal/AppData/Local/Temp/2e859953-f84c-40e2-8d71-f9fc690fa056_stitch_thesis_defense_slides_generator%20(1).zip.056/code.html
+
+东北师范大学硕士学位论文预答辩 · 基于大语言模型的 ABC 音乐生成
+file:///C:/Users/tannal/Downloads/%E4%B8%9C%E5%8C%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E9%A2%84%E7%AD%94%E8%BE%A9%20%C2%B7%20%E5%9F%BA%E4%BA%8E%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%20ABC%20%E9%9F%B3%E4%B9%90%E7%94%9F%E6%88%90.pdf
+
+NENU-Thesis-Typst/template/chapter4.typ at 04c1091423128f72c3c77563a58ea96dfb01f571 · tannal/NENU-Thesis-Typst
+https://github.com/tannal/NENU-Thesis-Typst/blob/04c1091423128f72c3c77563a58ea96dfb01f571/template/chapter4.typ#L404
+
+东北师范大学硕士学位论文预答辩 · 基于大语言模型的 ABC 音乐生成
+file:///C:/Users/tannal/Downloads/%E4%B8%9C%E5%8C%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E9%A2%84%E7%AD%94%E8%BE%A9%20%C2%B7%20%E5%9F%BA%E4%BA%8E%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%20ABC%20%E9%9F%B3%E4%B9%90%E7%94%9F%E6%88%90.pdf
+
+东北师范大学硕士学位论文预答辩 · 基于大语言模型的 ABC 音乐生成
+file:///C:/Users/tannal/Downloads/%E4%B8%9C%E5%8C%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E9%A2%84%E7%AD%94%E8%BE%A9%20%C2%B7%20%E5%9F%BA%E4%BA%8E%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%20ABC%20%E9%9F%B3%E4%B9%90%E7%94%9F%E6%88%90.pdf
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+tannal (tannal)
+https://github.com/tannal
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+CapCut Skills | Supercharge creation with custom & built-in skills
+https://www.capcut.com/skills?enter_from=page_header&from_page=work_space
+
+CapCut Video Studio | The all-in-one canvas for video creation
+https://www.capcut.com/ai-creator/studio?enter_from=avm_homepage_input&from_page=new_home_video_studio&position=my_draft&entry_type=thinking&draftId=15532056589&conversationId=08e42969-01bf-401c-84b0-99081182abe3
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+script: WebAssembly Component Model execution and direct DOM bindings via WIT by tannal · Pull Request #48655 · servo/servo
+https://github.com/servo/servo/pull/48655
+
+Mail - Mego Tan - Outlook
+https://outlook.live.com/mail/0/inbox/id/AQQkADAwATNiZmYAZS05MjNkLWQzZjEtMDACLTAwCgAQAF7SIotiWNhNiEZotkXvnec%3D
+
+ChatGPT
+https://chatgpt.com/checkout/openai_llc/oaics_8c351d7f5e7f46c9b78041f1a4eea043?promoCode=WTHH7YCT5WGTRD6H&price_interval=month&selectedPlan=month&offer_return_path=%2Fpricing%2Foffers%3FpromoCode%3DWTHH7YCT5WGTRD6H%26price_interval%3Dmonth%26selectedPlan%3Dmonth
+
+cloudflare/kitesurf: Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
+https://github.com/cloudflare/kitesurf
+
+Settings — boat
+https://boat.dev/dashboard-v2/personal/settings
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+ladybird/Libraries/LibWasm at master · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/tree/master/Libraries/LibWasm
+
+Spark supabase - Google 搜索
+https://www.google.com/search?q=Spark+supabase&sca_esv=49076fb4430811f8&sxsrf=AKL5yDh7l85fDqxpla54yfG8HYBjhw7FGw%3A1797936630329&ei=9lUqa83VE_aBgLQPm9Og2AY&biw=1440&bih=731&uact=5&oq=Spark+supabase&gs_lp=Egxnd3Mtd2l6LXNlcnAiDlNwYXJrIHN1cGFiYXNlMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMgoQABhHGNYEGLADMg4QABjkAhjWBBiwA9gBATIOEAAY5AIY1gQYsAPYAQEyDhAAGOQCGNYEGLAD2AEBMhcQLhjcBhi4BhjaBhjYAhjIAxiwA9gBAUjcDFAiWOALcAF4AZABAJgBAKABAKoBALgBA8gBAPgBAZgCAaACBJgDAIgGAZAGDroGBggBEAEYCZIHATGgBwCyBwC4BwDCBwMyLTHIBwOACAE&sclient=gws-wiz-serp
+
+X 上的 Supabase：“we're forming an alliance 🤝 @tursodatabase supabase spark is coming” / X
+https://x.com/supabase/status/2106084992514232544
+
+Join the Zed Team
+https://zed.dev/jobs
+
+Job Application for Software Engineer Ⅰ at Flexport
+https://job-boards.greenhouse.io/flexport/jobs/7978696
+
+Sandboxes — boat
+https://boat.dev/dashboard-v2/personal/sandboxes
+
+Desktop — boat
+https://boat.dev/dashboard-v2/viewer#src=https%3A%2F%2Fbox-node-52a4ceb0b2f6c4a4-desktop.on.boat.dev%2Fstream.html%3FhostId%3D2017594113%26appId%3D881448767%26theme%3Dlight%26width%3D1920%26height%3D1080%26fps%3D60%23token%3Dbfdec9fa9c55241e3db433f63b2bd79416f59c00804332305ef067120c66aa27
+
+regression: panic: internal error: entered unreachable code: Unexpected FlexContext query during row flex intrinsic size calculation. (thread Script#1, at components/layout/flexbox/layout.rs:424) · Issue #61 · tannal/servo-fuzzing
+https://github.com/tannal/servo-fuzzing/issues/61
+
+tannal/servo-fuzzing: Servo fuzzing
+https://github.com/tannal/servo-fuzzing
+
+Pull requests · servo/servo
+https://github.com/servo/servo/pulls?q=author%3Atannal
+
+Meng Tan Coding experience (June 2026 - September 2026) - HedgeDoc
+https://notes.igalia.com/j6F9bUW2Qd2kU7xTdppRIA?view
+
+⚙ Query: Advanced Search
+https://phabricator.services.mozilla.com/differential/query/3_72Td7GtOAA/#R
+
+tursodatabase/libsql: libSQL is a fork of SQLite that is both Open Source, and Open Contributions.
+https://github.com/tursodatabase/libsql
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Issues · servo/servo
+https://github.com/servo/servo/issues
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+vedro: a storage backend for Servo · Issue #50077 · servo/servo
+https://github.com/servo/servo/issues/50077
+
+database systems 2026 fall - Google 搜索
+https://www.google.com/search?q=database+systems+2026+fall&oq=database+systems+2026+fall&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigAdIBCTEyNjg2ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8&mstk=AUtExfAIZpSHCBQC_QD7Me0U23xUcNAE95J_q8OXqDK91rz5CQxBsJASqBaLqhaokczocIxARvo8YebX-EARhQ8YRWTKzs0Q0B4eFlBp9OWT8d6im-Ofqbuee8u0KktKCy6S32GBmrkZ1-fZGXbtiFbkyGi2zSiZUozvUm4czqXcF9CC-jOIeqWinNlNrkCoChdLtrhHrNiIBs-q4bO3CfPIIxCkKY_uiVS_wFJkQ1p6YLw0ApZzi3F2B3qHWzS9vBebdi1Mt6iW26nWm-F7eSJ3KFBU_GfMNgPWpS3Wlc1btx8VYUMBNzPp-yo0X2A09m_N4DTjeaCPZE8FAw&csuir=1&udm=50&aioh=3&aep=154&atvm=2&mtid=2okqa_m6C47bkPIP5dOH6AM#aof=1
+
+Andy Pavlo joins ClickHouse to establish ClickHouse Labs | ClickHouse
+https://clickhouse.com/blog/andy-pavlo-joins-clickhouse
+
+Get started | daily.dev
+https://daily.dev/onboarding?stepId=dac2daa4-6a2f-40fe-9afb-27c40111ad95
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Comparing tursodatabase:main...tannal:fix/dangling-tx-poisoning · tursodatabase/turso
+https://github.com/tursodatabase/turso/compare/main...tannal:turso:fix/dangling-tx-poisoning?expand=1
+
+servo/servo: Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+https://github.com/servo/servo
+
+linebender/resvg: An SVG rendering library.
+https://github.com/linebender/resvg
+
+小红书校园招聘
+https://job.xiaohongshu.com/campus/share/position?xhsToken=XHSRC-7b2cef7c9c9e44698490b3e8d856c146&referer_code=1U4GLEPEWFYC
+
+小红书校园招聘
+https://job.xiaohongshu.com/campus/share/position/23136?referer_code=1U4GLEPEWFYC&xhsToken=XHSRC-7b2cef7c9c9e44698490b3e8d856c146
+
+Panic: thread 'crash_resolve_stroke_not_finite' panicked at crates/usvg/src/tree/mod.rs:529:9: assertion failed: n.is_finite() · Issue #1314 · linebender/resvg
+https://github.com/linebender/resvg/issues/1314
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+linebender/resvg: An SVG rendering library.
+https://github.com/linebender/resvg
+
+NENU-Thesis-Typst/assets/nenu-logo-blue.svg at 12-23 · tannal/NENU-Thesis-Typst
+https://github.com/tannal/NENU-Thesis-Typst/blob/12-23/assets/nenu-logo-blue.svg
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+rust-ammonia/rust-content-security-policy: Parse and validate Web Content-Security-Policy level 3
+https://github.com/rust-ammonia/rust-content-security-policy#63
+
+东北师范大学研究生学位论文写作格式规范 - Google 文档
+https://docs.google.com/document/d/18QB4H3vsUhc3vZwvPbX-Wf-4hbpUIB9bO1AfmYR43xA/edit?tab=t.0
+
+tannal/railwind: taiwind css inside browsers without any js code
+https://github.com/tannal/railwind
+
+哔哩哔哩 (゜-゜)つロ 干杯~-bilibili
+https://www.bilibili.com/
+
+校园招聘
+https://join.yuewen.com/school
+
+应届生招聘
+https://join.yuewen.com/graduate
+
+mobilerun · cloud phones for AI agents
+https://mobilerun.ai/
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Re: [WebKit/WebKit] Add parser, computed value and serialization stub implementation of display: math (no layout changes) (PR #82929) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhTDLVJMRfZtfXPfvqPBWbhJC
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Confirm your email for Lyber - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPVTCVZKldFmGhMJWgmJB
+
+Billing · Lyber
+https://www.lyber.ai/dashboard/billing/
+
+Google 翻译
+https://translate.google.com/?sl=auto&tl=zh-CN&text=subsidised&op=translate
+
+Re: [servo/servo] script: Introduce LifecycleObserver on GlobalScope (PR #50851) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPXlcFcZRJLlmbHjLkSfl
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Application – Student Software Engineer - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdWTDbrWlNvvFJsFssRxJZdH
+
+dreamshiftdev/dreamshift: Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.
+https://github.com/dreamshiftdev/dreamshift
+
+Re: [servo/servo] Panic: attempt to add with overflow (Issue #51057) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPXkzVgGfKFcmzGJWMTDr
+
+Pull requests · servo/servo
+https://github.com/servo/servo/pulls
+
+Re: [servo/servo] script: Introduce LifecycleObserver on GlobalScope (PR #50851) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPXlcFcZRJLlmbHjLkSfl
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851
+
+Re: [servo/servo] Panic: attempt to add with overflow (Issue #51057) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPXkzVgGfKFcmzGJWMTDr
+
+Issues · servo/servo
+https://github.com/servo/servo/issues
+
+Application – Student Software Engineer - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdWTDbrWlNvvFJsFssRxJZdH
+
+janik-sauerbier (Janik)
+https://github.com/janik-sauerbier
+
+Re: [servo/servo] script: Introduce LifecycleObserver on GlobalScope (PR #50851) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXdPXlcFcZRJLlmbHjLkSfl
+
+Pull requests · servo/servo
+https://github.com/servo/servo/pulls
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Issues · servo/servo
+https://github.com/servo/servo/issues?q=author%3Atannal
+
+Re: Neon Open Source Program Application (tannal2409@gmail.com) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXcmHKVpGccNCqxnLcBxhJH
+
+Email Verification
+https://console.neon.tech/realms/prod-realm/login-actions/required-action?execution=VERIFY_EMAIL&client_id=neon-console&tab_id=YuxC6Pxn828&client_data=eyJydSI6Imh0dHBzOi8vY29uc29sZS5uZW9uLnRlY2gvYXV0aC9rZXljbG9hay9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoiLU5LcXBxbXg2WFp1Q3JwclR4NFUtQT09LCwsIn0
+
+Verify email - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdZlfWTHqcwVNtcjWxggcKsq
+
+Neon Console
+https://console.neon.tech/app/org-summer-scene-20393347/billing
+
+Re: Neon Open Source Program Application (tannal2409@gmail.com) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXcmHKVpGccNCqxnLcBxhJH
+
+Neon Console
+https://console.neon.tech/app/org-summer-scene-20393347/settings
+
+Re: Neon Open Source Program Application (tannal2409@gmail.com) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdXcmHKVpGccNCqxnLcBxhJH
+
+Neon Console
+https://console.neon.tech/app/org-summer-scene-20393347/settings
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+收件箱 (1) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+Find remote startups hiring for you right now | Backdoor
+https://backdoorai.app/remote-jobs
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+ChatGPT
+https://chatgpt.com/?promo_campaign=team-1-month-free#pricing
+
+Issues · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues
+
+收件箱 - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+The Fairwind Program: Gemini Cyber Models for Defenders — Google DeepMind
+https://deepmind.google/fairwind-program/
+
+DioxusLabs/blitz: A radically modular HTML/CSS rendering engine
+https://github.com/DioxusLabs/blitz
+
+Code search results
+https://github.com/search?q=repo%3Alinebender%2Fparley+markdown&type=code
+
+Markdown Viewer - Online Markdown Editor with Live Preview
+https://markdownviewer.pages.dev/
+
+东北师范大学硕士学位论文预答辩 · 基于大语言模型的 ABC 音乐生成
+file:///C:/Users/tannal/AppData/Local/Temp/41b189bd-7760-4908-98a5-1042209aeb96_stitch_thesis_defense_slides_generator%20(7).zip.b96/code.html
+
+Mupt - Google 搜索
+https://www.google.com/search?q=Mupt&oq=Mupt&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTILCAEQABgKGAsYgAQyCwgCEAAYChgLGIAEMgsIAxAAGAoYCxiABDILCAQQABgKGAsYgAQyCwgFEAAYChgLGIAEMgsIBhAAGAoYCxiABDILCAcQABgKGAsYgAQyCwgIEAAYChgLGIAEMgsICRAAGAoYCxiABNIBBzkyNmowajeoAgCwAgA&sourceid=chrome&ie=UTF-8&mstk=AUtExfBVVf5Y2Duvd2tVhSMpSSQ61AUOKZM-mRBJW1sZjRpogjuhkS6in4GIO9roImwuWmLY2HJqyknpSpdnaTMf3xKxFTsO-9wtD5nq1tT1kezZ5XOYsQ5JkJokf3TLbmnAdM5pBaE1xhv5NqGSF-n1-RQbswSyYA6M-yHYGqZTGu4Rag_I3d5XvmKct-KvQRuwIMReU_dqApkiIoDMaAgELz-2Ub6_Owuqykv9iJD5-j8cv1zs6fsZfa2KJ7ZV9BNKCEXIEigcRJ-ZpmD2H7xicR_V3IMBMVLm9DCP8nWk38MZv3sdB1BoasQzCF-TgkPL-4iRxTbDal7AoQ&csuir=1&aioh=3&aep=154&atvm=2&mtid=wQota-btGbz9kPIP2snwoAU&udm=50#aof=1
+
+2404.06393
+https://arxiv.org/pdf/2404.06393
+
+Re: [servo/servo] Panic: Overflow in servo-xpath substring() when start position is -Infinity (components/xpath/src/functions.rs:277 (Issue #51079) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdZmbLbNNvmbTKMKQcGTVhpq
+
+Panic: Overflow in servo-xpath substring() when start position is -Infinity (components/xpath/src/functions.rs:277 · Issue #51079 · servo/servo
+https://github.com/servo/servo/issues/51079#issuecomment-8033812823
+
+The 2026 Wrap-up - YouTube
+https://www.youtube.com/watch?v=jyVP8mj-RS8
+
+Panic: Overflow in servo-xpath substring() when start position is -Infinity (components/xpath/src/functions.rs:277 · Issue #51079 · servo/servo
+https://github.com/servo/servo/issues/51079
+
+Releases · tannal/wemeet-portable
+https://github.com/tannal/wemeet-portable/releases
+
+Markdown Viewer - Online Markdown Editor with Live Preview
+https://markdownviewer.pages.dev/
+
+Welcome to Markdown
+file:///C:/Users/tannal/Downloads/%E9%80%90%E5%AD%97%E7%A8%BF.pdf
+
+微信文件传输助手网页版
+https://szfilehelper.weixin.qq.com/
+
+tannal/servo at observability-phase2-heap-graph
+https://github.com/tannal/servo/tree/observability-phase2-heap-graph
+
+script: Introduce LifecycleObserver on GlobalScope by tannal · Pull Request #50851 · servo/servo
+https://github.com/servo/servo/pull/50851/changes
+
+收件箱 (5) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox
+
+servo CVE - Google 搜索
+https://www.google.com/search?q=servo+CVE&sca_esv=323ad5de51e0d9c6&sxsrf=AKL5yDhJHk0ap7r6_kQMiGwNcb-p6SDAHg%3A1798209034864&ei=Cn4ua-OgNOXGkPIPysDKuA0&uact=5&oq=servo+CVE&gs_lp=Egxnd3Mtd2l6LXNlcnAiCXNlcnZvIENWRTIIEAAYgAQYywEyBBAAGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgFGB4yBhAAGAUYHjIGEAAYBRgeMgYQABgFGB4yBhAAGAgYHjIGEAAYCBgeSPMQUIoBWK4OcAF4AJABAJgBygSgAaoUqgEJMi03LjEuMC4xuAEDyAEA-AEBmAIJoAL1EsICChAAGEcY1gQYsAPCAgQQIxgnwgIKEAAYgAQYigUYQ8ICBRAAGIAEwgIIEAAYgAQYtAfCAhAQLhiABBiKBRhDGMcBGNEDwgIKEC4YgAQYigUYQ5gDAIgGAZAGCpIHCTEuMC42LjEuMaAH8DWyBwcyLTYuMS4xuAfuEsIHBzAuNC40LjHIByGACAE&sclient=gws-wiz-serp
+
+What is a "good" memory corruption vulnerability - Google 搜索
+https://www.google.com/search?q=What+is+a+%22good%22+memory+corruption+vulnerability&oq=What+is+a+%22good%22+memory+corruption+vulnerability&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzk2OWowajeoAgCwAgA&sourceid=chrome&ie=UTF-8
+
+servo-crash-developer-report/09-webrender-readback-render-task-size.html at main · tannal/servo-crash-developer-report
+https://github.com/tannal/servo-crash-developer-report/blob/main/09-webrender-readback-render-task-size.html
+
+UAF写入与控制流劫持 - DeepSeek
+https://chat.deepseek.com/
+
+Panic: VERIFICATION FAILED: !is_error() at Libraries/LibWeb/WebIDL/ExceptionOr.h:127 · Issue #17483 · LadybirdBrowser/ladybird
+https://github.com/LadybirdBrowser/ladybird/issues/17483
+
+Billing · Lyber
+https://www.lyber.ai/dashboard/billing/
+
+Re: [linebender/resvg] Panic: called `Option::unwrap()` on a `None` value (Issue #1315) - tannal2409@gmail.com - Gmail
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdbwGDVQvGbwkhHTCMPSPGSB
+
+usvg: Skip effects with a region out of range by LaurenzV · Pull Request #1330 · linebender/resvg
+https://github.com/linebender/resvg/pull/1330
+
+(9) Q&A January 2021 (now with cat) - YouTube
+https://www.youtube.com/watch?v=hmMbHB0zYrM&t=6125s
+
+Project Genie
+https://labs.google/fx/projectgenie
+
+web-platform-tests dashboard
+https://wpt.fyi/results/IndexedDB?product=servo&product=ladybird
+
+deepseek-ai/chat-demo: Chat Demo
+https://github.com/deepseek-ai/chat-demo
+
+mrobinson/servo-leaks
+https://github.com/mrobinson/servo-leaks
+
+a17 · 代码、数据、资产与报告 · 2026-12-26 - Google 云端硬盘
+https://drive.google.com/drive/folders/1xbGnPUvOpI6ck7k9QxPD4BCf_G0vJybV
+
+LFX Mentorship 2027 Term1 - Google 搜索
+https://www.google.com/search?q=LFX+Mentorship+2027+Term1&oq=LFX+Mentorship+2027+Term1&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzI0OGowajeoAgCwAgA&sourceid=chrome&ie=UTF-8&mstk=AUtExfDsZL3vrWP8l9sq1EVa8Z7h4AwN6SxhDtQoFIklNxsAfy7FjXufJGV9sEuCq1PoqCmYyd5w19hSqJy3MBd_o9ciMOyw147SGujxV0dF1zx8m6NFZFgjGeT3HgOpq1IM4kJLI07fKEbWezkRDTEWKkK_-Km3edOJ4tZA36glZHOl4VTDmX84ZDNitBFHwxN-GtGEx6S9wFHZyDAqGbk-n6juqnq90B5HJNPIagDlXEdCEEGZ72efzSL5iZEKBjT4fekE53xWgFHG0nRwMH4-3LPIW-zFK2IQW9J6k1VRx2JH5pAiLR7YwQQzTAwcXLDx-HsrcN3zEaUMBw&csuir=1&aioh=3&aep=154&atvm=2&mtid=wkIva-TnMJyygLQPy86RyQk&udm=50#aof=1
+
+cksystemsteaching/selfie: An educational software system of a tiny self-compiling C compiler, a tiny self-executing RISC-V emulator, and a tiny self-hosting RISC-V hypervisor.
+https://github.com/cksystemsteaching/selfie
+
+inbox.md - tannal.glitch.me [GitHub] - Visual Studio Code - GitHub
+https://vscode.dev/github/tannal/tannal.glitch.me?vscode-lang=zh-cn
+
+应届生招聘
+https://join.yuewen.com/graduate
+
+What Happened to Deno? Ryan Dahl Explains - YouTube
+https://www.youtube.com/watch?v=8h7ZRfk4EMQ&t=25s
 
 # 2026-11-23
 
