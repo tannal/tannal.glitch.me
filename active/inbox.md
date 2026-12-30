@@ -1,4 +1,8 @@
 
+
+codex remote-control -c 'approval_policy="never"' -c 'sandbox_mode="danger-full-access"' start
+
+
 pactl list short source-outputs
 pactl list short sources | grep monitor
 pactl move-source-output 3 \
