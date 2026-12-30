@@ -1,7 +1,12 @@
 
 
-codex remote-control -c 'approval_policy="never"' -c 'sandbox_mode="danger-full-access"' start
+caddy + Authelia + easytier
 
+PostgreSQL + S3 兼容存储 + OIDC + 模块化单体
+
+BigWalk.DirectConnect
+
+codex remote-control -c 'approval_policy="never"' -c 'sandbox_mode="danger-full-access"' start
 
 pactl list short source-outputs
 pactl list short sources | grep monitor
