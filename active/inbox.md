@@ -1,5 +1,17 @@
 
 
+私人网络，游戏联机，最后是一个工作区网络，这个网络里面会有我的私域互联网服务用于和朋友沉淀资产信息流和数据视频表格PPT typst markdown 图表 论文 算力资源 亚马逊等社交媒体账号矩阵，本身社交媒体等各种服务
+
+一个2core 2GB/4GB的腾讯云服务器，公网ip 443 80 端口入口，流量进来后转发到p2p的内网，内网有Linux和树莓派服务器部署了现代S3兼容的作为文件存储层，和postgres数据库以及go rust的现代后端系统，系统是一个协同权限管理的文档系统，统一sso登录，就这样，同时这个文档系统支持agent native
+
+整体架构协同设计参考zed和supabase，特别是zed crdt设计协同方案，
+
+PostgreSQL 管所有“会变、要查、要协同、要跑 RLS 权限”的文本与代码（Markdown、Typst 源码、台账数据）；S3（RustFS）专心管所有“大体积、写完就不改”的二进制和打包资产（图片、视频、Typst 编好的 PDF、Parquet 数据集、数据库备份包）。 两者各干各最擅长的活，基本不会碰到瓶颈。
+
+后端选go，客户端选rust wasm 原生web优先 wasm
+
+公网入口腾讯云 极致压榨硬件？
+
 caddy + Authelia + easytier
 
 PostgreSQL + S3 兼容存储 + OIDC + 模块化单体
