@@ -1,4 +1,8 @@
 
+pactl list short source-outputs
+pactl list short sources | grep monitor
+pactl move-source-output 3 \
+  alsa_output.pci-0000_00_1f.3.iec958-stereo.monitor
 
 sudo bash "$HOME/.local/opt/rust-computer/trial2/update-trial.sh"
 
@@ -827,11 +831,6 @@ https://one.google.com/ai
 
 brew install blackhole-2ch && sudo killall coreaudiod
 brew uninstall blackhole-2ch && sudo killall coreaudiod
-
-pactl list short source-outputs
-pactl list short sources | grep monitor
-pactl move-source-output 3 \
-  alsa_output.pci-0000_00_1f.3.iec958-stereo.monitor
 
 
 xattr -cr ~/Downloads/"MRT2 Bundle.zip"
